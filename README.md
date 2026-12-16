@@ -671,3 +671,13 @@ Laravel - pintu GitHub-ku selalu terbuka. Sampai jumpa di commit berikutnya! üê
 *Build it, break it, learn it, ship it.*
 
 </div>
+
+---
+
+## Kolofon
+
+- Profil ini ditulis dan dirawat dengan bantuan **Hermes / Haxxor Prometheus**.
+- Tangkapan kanal sosial diambil dari akun publik: YouTube, Facebook, Instagram, X, NexusMods.
+- Badge dibuat dengan [shields.io](https://shields.io), ikon dari [Simple Icons](https://simpleicons.org).
+- Semua isi bersifat pribadi; angka (subscriber, video) bisa berubah seiring waktu.
+- Dibangun dengan markdown polos - tanpa template, tanpa generator.
