@@ -1,10 +1,10 @@
 <div align="center">
 
-# Hi, I'm Arfan 👋
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=8A2BE2&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Arfan+%F0%9F%91%8B;Sistem+Informasi+Student+%40+UBSI;Laravel+%26+Bot+Developer;Gaming+Content+Creator" alt="Typing SVG" />
 
 ### Mahasiswa Sistem Informasi · Web Developer · Gaming Content Creator
 
-*"just trying to be perfect"*
+<i>"just trying to be perfect"</i>
 
 [![GitHub](https://img.shields.io/badge/GitHub-EruZerion-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EruZerion)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/_arfan.jordan_nalole_)
@@ -13,11 +13,14 @@
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Arfan-Jordan_Nalole)
 [![NexusMods](https://img.shields.io/badge/NexusMods-ROKEZMAN-DA8E00?style=for-the-badge&logo=nexusmods&logoColor=white)](https://www.nexusmods.com/profile/ROKEZMAN)
 
+![Profile views](https://komarev.com/ghpvc/?username=EruZerion&label=Profile%20views&color=8A2BE2&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/EruZerion?label=Followers&style=for-the-badge&color=8A2BE2)
+
 </div>
 
 ---
 
-## Halo, aku Arfan
+## 💫 Halo, aku Arfan
 
 Nama lengkapku **Muhammad Arfan Jordan Nalole**. Di dunia nyata orang memanggilku **Arfan**,
 di komunitas game aku lebih dikenal sebagai **OKEZ** atau **GMARFANJ**, dan untuk urusan kode
@@ -42,7 +45,20 @@ hasil percobaan - kebiasaan yang ternyata kepakai banget saat debugging kode.
 
 ---
 
-## Tentang Aku
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=EruZerion&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EruZerion&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=EruZerion&theme=tokyonight&hide_border=true" alt="Streak" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=EruZerion&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="Trophies" />
+
+</div>
+
+## 🙋 Tentang Aku
 
 - 🎓 Mahasiswa **S1 Sistem Informasi**, sedang menempuh tahap **skripsi**
 - 💻 Fokus di **Laravel** untuk aplikasi web, **Python/Node.js** untuk bot
@@ -66,7 +82,7 @@ hasil percobaan - kebiasaan yang ternyata kepakai banget saat debugging kode.
 
 ---
 
-## Jejak Digital
+## 🌐 Jejak Digital
 
 | Kanal | Isi |
 | --- | --- |
@@ -78,7 +94,7 @@ hasil percobaan - kebiasaan yang ternyata kepakai banget saat debugging kode.
 
 ---
 
-## Yang Aku Bangun
+## 🧩 Yang Aku Bangun
 
 <div align="center">
 
@@ -91,7 +107,13 @@ hasil percobaan - kebiasaan yang ternyata kepakai banget saat debugging kode.
 
 ---
 
-## Teknologi
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,laravel,livewire,python,js,nodejs,mysql,sqlite,tailwind,html,css,git,github,vscode,blender,ubuntu&perline=8" alt="Tech stack" />
+</p>
+
+## 💻 Teknologi
 
 | Kategori | Yang aku pakai | Catatan |
 | --- | --- | --- |
@@ -106,7 +128,7 @@ hasil percobaan - kebiasaan yang ternyata kepakai banget saat debugging kode.
 
 ---
 
-## Proyek Pilihan
+## 🚀 Proyek Pilihan
 
 <details>
 <summary><b>NEXTEAM</b> — Sistem Pendukung Keputusan pembentukan tim proyek mahasiswa (Laravel 11 + Livewire)</summary>
@@ -185,7 +207,7 @@ Stack: Laravel 10 · MySQL · Blade · Vite.
 
 ---
 
-## Dunia Gaming
+## 🎮 Dunia Gaming
 
 Gaming bukan cuma hobi buatku. Dari situ aku belajar menyusun strategi, mencatat hasil,
 membandingkan build, dan mengedit video.
@@ -209,7 +231,7 @@ Selain main, aku suka baca lore, membandingkan statistik, dan membuat konten gam
 
 ---
 
-## Kreator Konten
+## 🎬 Kreator Konten
 
 - Kanal YouTube **@Arfan-Jordan_Nalole** berisi ratusan video gameplay dan showcase.
 - Editing video sendiri (Adobe Premiere Pro), termasuk pemotongan, level audio,
@@ -219,7 +241,7 @@ Selain main, aku suka baca lore, membandingkan statistik, dan membuat konten gam
 
 ---
 
-## Perangkat & Setup
+## 🖥️ Perangkat & Setup
 
 | Perangkat | Spesifikasi |
 | --- | --- |
@@ -231,7 +253,7 @@ Suka ngoprek hardware juga: manajemen RAM, pagefile, SSD, sampai cache Python/pi
 
 ---
 
-## Sedang Dipelajari & Rencana
+## 📚 Sedang Dipelajari & Rencana
 
 - [x] Dasar Laravel: route, controller, Blade, Eloquent
 - [x] Membangun bot komunitas (Discord & WhatsApp)
@@ -244,7 +266,7 @@ Suka ngoprek hardware juga: manajemen RAM, pagefile, SSD, sampai cache Python/pi
 
 ---
 
-## Prinsip Kerja
+## 🧭 Prinsip Kerja
 
 > **Bukti dulu, baru klaim.** Kalau bilang "berhasil", harus ada output perintah yang nyata.
 
@@ -256,7 +278,7 @@ Suka ngoprek hardware juga: manajemen RAM, pagefile, SSD, sampai cache Python/pi
 
 ---
 
-## Perjalanan Singkat
+## 🛤️ Perjalanan Singkat
 
 | Tahap | Yang terjadi |
 | --- | --- |
@@ -268,7 +290,7 @@ Suka ngoprek hardware juga: manajemen RAM, pagefile, SSD, sampai cache Python/pi
 
 ---
 
-## Di Luar Koding
+## 🌸 Di Luar Koding
 
 - 📺 Anime & kultur Jepang, sesekali datang ke event seperti Comifuro
 - 🐱 Menyayangi (dan merawat) kucing peliharaan
@@ -277,7 +299,7 @@ Suka ngoprek hardware juga: manajemen RAM, pagefile, SSD, sampai cache Python/pi
 
 ---
 
-## Kontak & Kolaborasi
+## 📬 Kontak & Kolaborasi
 
 Terbuka untuk diskusi, kolaborasi proyek kampus, atau sekadar bertukar ide soal game, bot,
 dan pengembangan web.
@@ -294,7 +316,7 @@ dan pengembangan web.
 
 ---
 
-## Catatan Teknis
+## 🧠 Catatan Teknis
 
 <details>
 <summary><b>Apa itu TOPSIS, dan kenapa aku memakainya?</b></summary>
@@ -375,7 +397,7 @@ manusiawi.**
 
 ---
 
-## Cara Aku Bekerja
+## ⚙️ Cara Aku Bekerja
 
 Dari kebiasaan yang terbentuk selama mengerjakan proyek:
 
@@ -392,7 +414,7 @@ Dari kebiasaan yang terbentuk selama mengerjakan proyek:
 
 ---
 
-## Glosarium
+## 📖 Glosarium
 
 | Istilah | Arti singkat |
 | --- | --- |
@@ -413,7 +435,7 @@ Dari kebiasaan yang terbentuk selama mengerjakan proyek:
 
 ---
 
-## Setup Pengembangan
+## 🧪 Setup Pengembangan
 
 <details>
 <summary><b>Aplikasi Laravel (NEXTEAM, CarRental, TOKOONLINE)</b></summary>
@@ -463,7 +485,7 @@ Atau cukup klik dua kali `JALANKAN_ZENITH.bat` lalu pilih menu 1 atau 2.
 
 ---
 
-## FAQ
+## ❓ FAQ
 
 <details>
 <summary><b>Kenapa repo-ku banyak yang privat?</b></summary>
@@ -498,7 +520,7 @@ game Discord). Memisahkannya membuat kode lebih mudah dirawat dan diuji.
 
 ---
 
-## Inspirasi & Kredit
+## 🙏 Inspirasi & Kredit
 
 Proyek-proyek ini berdiri di atas karya orang lain:
 
@@ -512,7 +534,7 @@ Proyek-proyek ini berdiri di atas karya orang lain:
 
 ---
 
-## Kutipan Favorit
+## 💬 Kutipan Favorit
 
 > "Simplicity is prerequisite for reliability." — Edsger W. Dijkstra
 
@@ -531,7 +553,7 @@ Proyek-proyek ini berdiri di atas karya orang lain:
 
 ---
 
-## Hunter's Log
+## 🐉 Hunter's Log
 
 Beberapa jejak perburuan yang pernah aku rekam di kanal YouTube (dari video yang kutayangkan):
 
@@ -552,7 +574,7 @@ membandingkan hasil sebelum-sesudah ganti build.
 
 ---
 
-## Catatan Belajar Programming
+## 📝 Catatan Belajar Programming
 
 Hal-hal yang sering kepakai dan terus aku pakai:
 
@@ -570,7 +592,7 @@ Hal-hal yang sering kepakai dan terus aku pakai:
 
 ---
 
-## Ide ke Depan
+## 💡 Ide ke Depan
 
 - Bot komunitas dengan integrasi LLM yang lebih pintar (konteks grup, bukan sekadar menjawab).
 - Modul laporan yang bisa membandingkan beberapa run TOPSIS berdampingan.
@@ -579,7 +601,7 @@ Hal-hal yang sering kepakai dan terus aku pakai:
 
 ---
 
-## Statistik Repo
+## 📈 Statistik Repo
 
 | Repo | Kategori | Status |
 | --- | --- | --- |
@@ -593,7 +615,7 @@ tapi commit-nya tetap tercatat di dalam repo privat tersebut.
 
 ---
 
-## Catatan Optimasi Windows
+## 🪟 Catatan Optimasi Windows
 
 Kebiasaan yang aku pakai untuk menjaga laptop tetap enak dipakai (aman dan bisa dibatalkan):
 
@@ -610,7 +632,7 @@ Prinsipnya: **ukur dulu, baru ubah**. Tanpa angka sebelum/sesudah, "optimasi" ha
 
 ---
 
-## Checklist Sebelum Demo / Presentasi
+## ✅ Checklist Sebelum Demo / Presentasi
 
 - [ ] Server jalan: `php artisan serve` (atau `JALANKAN_*.bat`)
 - [ ] Database bisa dibuka, data contoh ada
@@ -626,7 +648,7 @@ terlebih dahulu - dua penyebab tersering.
 
 ---
 
-## Catatan Database
+## 🗄️ Catatan Database
 
 ```sql
 -- contoh query yang sering dipakai saat mengolah data
@@ -647,7 +669,7 @@ Tips:
 
 ---
 
-## Lisensi & Hak Cipta
+## ⚖️ Lisensi & Hak Cipta
 
 Kode proyek-proyekku dirilis dengan lisensi yang tertera di masing-masing repo
 (sebagian **MIT**). Aset pihak ketiga - logo game, suara, dan materi komunitas - tetap milik
@@ -656,7 +678,7 @@ pemiliknya masing-masing dan dipakai hanya untuk keperluan pribadi/pembelajaran.
 Kalau kamu memakai bagian dari kode ini, cukup cantumkan atribusi ke repo aslinya. Kalau ingin
 menggunakan aset dari game, ikuti ketentuan pemilik hak ciptanya - bukan ketentuanku.
 
-## Penutup
+## 🌙 Penutup
 
 Terima kasih sudah membaca sampai akhir! Profil ini aku rawat seperti aku merawat kucing di
 rumah: pelan-pelan, konsisten, dan berulang kali dicek.
@@ -674,7 +696,7 @@ Laravel - pintu GitHub-ku selalu terbuka. Sampai jumpa di commit berikutnya! �
 
 ---
 
-## Kolofon
+## 🧾 Kolofon
 
 - Profil ini ditulis dan dirawat dengan bantuan **Hermes / Haxxor Prometheus**.
 - Tangkapan kanal sosial diambil dari akun publik: YouTube, Facebook, Instagram, X, NexusMods.
