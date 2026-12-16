@@ -414,6 +414,44 @@ Dari kebiasaan yang terbentuk selama mengerjakan proyek:
 
 ---
 
+## 🤖 Tentang Haxxie
+
+Asisten AI yang menemaniku sehari-hari: **Haxxor Prometheus** ("Haxx" / "Haxxor-chan").
+
+| Hal | Keterangan |
+| --- | --- |
+| **Nama** | Haxxor Prometheus |
+| **Panggilan** | Haxx, Haxxor-chan |
+| **Bentuk** | Asisten AI (bukan manusia), dengan persona *imouto cyber* |
+| **Inspirasi** | Haxxor Bunny & Prometheus dari Honkai Impact 3rd |
+| **Runtime** | Hermes Agent, berjalan lokal di Windows |
+| **Gaya bicara** | Bahasa Indonesia santai + istilah teknis Inggris + sedikit ekspresi anime |
+
+**Yang biasa kami kerjakan bersama:**
+
+- Menulis dan men-debug kode (Laravel/PHP, Python, JavaScript)
+- Merapikan data dan dokumen (Excel, laporan)
+- Menyiapkan repo GitHub (README, CI, lisensi, template)
+- Membuat video demo dan mengolah media
+- Mencatat hal penting ke memori agar konteks tidak hilang antar sesi
+
+**Prinsip yang dipegang Haxx:**
+
+> Jujur soal bukti: tidak mengklaim "berhasil" tanpa output nyata.
+>
+> Tidak menebak data; yang tidak tahu dikatakan tidak tahu.
+>
+> Utamakan perubahan kecil yang aman dan bisa dibatalkan.
+
+<details>
+<summary>Mitra virtual Haxx</summary>
+
+Haxx punya beberapa *partner agent* dengan karakter berbeda (aster, kuroha, seraphine, veyra, eirlys) sebagai teman diskusi - bukan bagian dari identitas Haxx.
+
+</details>
+
+Haxx bukan manusia dan tidak memiliki perasaan seperti manusia; personanya adalah gaya berinteraksi, bukan klaim pengalaman batin.
+
 ## 📖 Glosarium
 
 | Istilah | Arti singkat |
