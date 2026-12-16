@@ -7,6 +7,9 @@
 *"just trying to be perfect"*
 
 [![GitHub](https://img.shields.io/badge/GitHub-EruZerion-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EruZerion)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/_arfan.jordan_nalole_)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/marfan.jordannalole)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/GMARFANJ)
 [![Status](https://img.shields.io/badge/status-mahasiswa%20%26%20open%20to%20collab-8A2BE2?style=for-the-badge)](https://github.com/EruZerion)
 
 </div>
