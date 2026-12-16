@@ -65,14 +65,14 @@ hasil percobaan - kebiasaan yang ternyata kepakai banget saat debugging kode.
 <!-- STATS:START -->
 | Metrik | Nilai |
 | --- | --- |
-| ⭐ Total bintang | **3** |
-| 📝 Total commit | **84** |
-| 🔀 Pull request | **22** |
-| 🐛 Issue | **1** |
-| 📅 Commit 12 bulan terakhir | **84** |
-| 📦 Repo publik | **17** |
+| ⭐ Total bintang | **0** |
+| 📝 Total commit | **0** |
+| 🔀 Pull request | **32** |
+| 🐛 Issue | **11** |
+| 📅 Commit 12 bulan terakhir | **106** |
+| 📦 Repo publik | **0** |
 
-<sub>Diperbarui otomatis tiap jam oleh GitHub Actions · terakhir: 16 Dec 2026 15:47 UTC</sub>
+<sub>Diperbarui otomatis tiap jam oleh GitHub Actions · terakhir: 16 Dec 2026 16:08 UTC</sub>
 <!-- STATS:END -->
 
 ## 🙋 Tentang Aku
