@@ -58,6 +58,23 @@ hasil percobaan - kebiasaan yang ternyata kepakai banget saat debugging kode.
 
 </div>
 
+## 📈 Statistik GitHub
+
+<!-- Bagian ini diperbarui otomatis oleh GitHub Actions tiap jam. -->
+
+<!-- STATS:START -->
+| Metrik | Nilai |
+| --- | --- |
+| ⭐ Total bintang | **3** |
+| 📝 Total commit | **84** |
+| 🔀 Pull request | **22** |
+| 🐛 Issue | **1** |
+| 📅 Commit 12 bulan terakhir | **84** |
+| 📦 Repo publik | **17** |
+
+<sub>Diperbarui otomatis tiap jam oleh GitHub Actions · terakhir: 16 Dec 2026 15:47 UTC</sub>
+<!-- STATS:END -->
+
 ## 🙋 Tentang Aku
 
 - 🎓 Mahasiswa **S1 Sistem Informasi**, sedang menempuh tahap **skripsi**
