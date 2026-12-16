@@ -73,12 +73,33 @@ benar-benar dipakai orang: aplikasi web, bot komunitas, sampai tool pengolahan d
 Gaming bukan cuma hobi, tapi tempat aku belajar hal teknis: modding, mencatat build,
 membandingkan statistik, sampai mengedit video gameplay.
 
-- 🐉 **Monster Hunter series** — World, Rise: Sunbreak, Frontier Z, XX, dan menantikan Wilds
-- 🌌 **HoYoverse** — Honkai: Star Rail, Zenless Zone Zero, Honkai Impact 3rd
-- ⚔️ **Lainnya** — Wuthering Waves, Punishing: Gray Raven, Genshin Impact, Black Desert Mobile,
-  Arknights: Endfield, Delta Force, Resident Evil, AdventureQuest Worlds
-- 🏇 **Kasual** — Uma Musume: Pretty Derby
+| Game | Kenapa relevan buatku |
+| --- | --- |
+| **Monster Hunter** (World, Rise: Sunbreak, Frontier Z, XX, Wilds) | Build/armor sets, hitungan damage, dan komunitas hunting |
+| **Honkai: Star Rail** | Analisis karakter & team comp |
+| **Zenless Zone Zero** | Combat dan build agent |
+| **Honkai Impact 3rd** | Lore dan game lama yang bikin nagih |
+| **Wuthering Waves** | Open-world combat |
+| **Punishing: Gray Raven** | Action combat |
+| **Genshin Impact** | Eksplorasi |
+| **Black Desert Mobile** | Grinding dan ekonomi game |
+| **Arknights: Endfield** | Menunggu & mengikuti update |
+| **Delta Force / Resident Evil** | FPS & survival horror |
+| **AdventureQuest Worlds** | Nostalgia MMORPG browser |
+| **Uma Musume: Pretty Derby** | Kasual dan koleksi kartu |
+
 - 🧩 Di luar layar: biliar, board game, dan UNO bareng teman
+- 🎬 Suka mengedit video dan membuat aset 3D sendiri
+
+## Perangkat & Setup
+
+| Perangkat | Spesifikasi |
+| --- | --- |
+| **Laptop** | Axioo Pongo 725 · Intel Core i7-12700H · NVIDIA RTX 2050 · RAM dual-channel · SSD NVMe |
+| **Smartphone** | POCO F7 (HyperOS) |
+| **Tools harian** | VS Code · Git · Composer · npm · FlyEnv (PHP/MySQL) · Laragon |
+
+Suka ngoprek hardware juga: manajemen RAM, pagefile, SSD, sampai cache Python/pip.
 
 ## Sedang Dipelajari
 
@@ -101,10 +122,24 @@ membandingkan statistik, sampai mengedit video gameplay.
 - 🐱 Menyayangi (dan merawat) kucing peliharaan
 - 🎬 Editing video dan desain 3D sebagai selingan kreatif
 
-## Kontak
+## Perjalanan Singkat
+
+| Tahap | Yang terjadi |
+| --- | --- |
+| **Rasa penasaran** | Mulai dari game, mod, dan ingin tahu "kenapa bisa jalan begini?" |
+| **Kuliah** | Menempuh S1 Sistem Informasi (UBSI) — database, pemrograman web, analisis sistem |
+| **Praktik** | PKL di instansi pemerintahan desa, mengolah data administrasi dengan rapi dan jujur |
+| **Membangun** | NEXTEAM (SPK TOPSIS) dan ZENITH (bot Discord + WhatsApp) |
+| **Sekarang** | Menyelesaikan skripsi sambil terus ngoprek dan merawat repo |
+
+## Kontak & Kolaborasi
+
+Terbuka untuk diskusi, kolaborasi proyek kampus, atau sekadar bertukar ide soal game, bot,
+dan pengembangan web.
 
 - GitHub: [@EruZerion](https://github.com/EruZerion)
 - YouTube: [@Arfan-Jordan_Nalole](https://www.youtube.com/@Arfan-Jordan_Nalole)
+- NexusMods: [ROKEZMAN](https://www.nexusmods.com/profile/ROKEZMAN)
 
 <div align="center">
 
