@@ -2,7 +2,7 @@
 
 # Hi, I'm Arfan 👋
 
-### Mahasiswa Sistem Informasi · Web Developer · Pembuat Bot Discord & WhatsApp
+### Mahasiswa Sistem Informasi · Web Developer · Gaming Content Creator
 
 *"just trying to be perfect"*
 
@@ -10,7 +10,8 @@
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/_arfan.jordan_nalole_)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/marfan.jordannalole)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/GMARFANJ)
-[![Status](https://img.shields.io/badge/status-mahasiswa%20%26%20open%20to%20collab-8A2BE2?style=for-the-badge)](https://github.com/EruZerion)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Arfan-Jordan_Nalole)
+[![NexusMods](https://img.shields.io/badge/NexusMods-ROKEZMAN-DA8E00?style=for-the-badge&logo=nexusmods&logoColor=white)](https://www.nexusmods.com/profile/ROKEZMAN)
 
 </div>
 
@@ -18,20 +19,30 @@
 
 ## Tentang Saya
 
-Halo! Aku **Arfan** (biasa dipanggil **OKEZ**, handle developer **Sir-Nalole**) — mahasiswa **S1 Sistem Informasi**
-di Universitas Bina Sarana Informatika (UBSI), dan suka membangun perangkat lunak yang benar-benar dipakai
-orang: aplikasi web, bot komunitas, sampai tool pengolahan data.
+Halo! Aku **Arfan** — biasa dipanggil **OKEZ**, dengan handle developer **Sir-Nalole**.
+Mahasiswa **S1 Sistem Informasi** di Universitas Bina Sarana Informatika (UBSI), sekaligus
+gamer dan kreator konten kecil-kecilan di YouTube. Aku suka membangun perangkat lunak yang
+benar-benar dipakai orang: aplikasi web, bot komunitas, sampai tool pengolahan data.
 
-- 🎓 Sedang menempuh skripsi di bidang **Sistem Informasi**
-- 💻 Fokus di **Laravel** untuk aplikasi web dan **Python/Node.js** untuk bot
-- 📊 Tertarik pada **Sistem Pendukung Keputusan (TOPSIS/MCDM)**, pengolahan data, dan **integrasi AI/LLM**
+- 🎓 Sedang menempuh **skripsi** di bidang Sistem Informasi
+- 💻 Fokus di **Laravel** untuk aplikasi web, **Python/Node.js** untuk bot
+- 📊 Tertarik pada **SPK (TOPSIS/MCDM)**, pengolahan data, dan **integrasi AI/LLM**
 - 🏛️ Pernah praktik kerja lapangan di instansi pemerintahan desa (pengolahan data administrasi)
-- 🎨 Bisa juga desain 3D (Blender), editing video (Premiere Pro), dan analisis sistem (UML)
+- 🎮 Aktif di komunitas game: **Monster Hunter**, HoYoverse, dan mod komunitas
+- 🎨 Bisa juga 3D (Blender), editing video (Premiere Pro), dan analisis sistem (UML)
 - 🌱 Prinsipku: kalau ada bug, bedah pelan-pelan sampai akar masalahnya ketemu
+
+## Jejak Digital
+
+| Kanal | Isi |
+| --- | --- |
+| [YouTube @Arfan-Jordan_Nalole](https://www.youtube.com/@Arfan-Jordan_Nalole) | 216 video gameplay & showcase (Monster Hunter, ZZZ, WuWa, PGR, Honkai Impact 3, Genshin) |
+| [NexusMods ROKEZMAN](https://www.nexusmods.com/profile/ROKEZMAN) | Anggota komunitas modding |
+| [Instagram](https://instagram.com/_arfan.jordan_nalole_) · [Facebook](https://facebook.com/marfan.jordannalole) · [X](https://x.com/GMARFANJ) | Jejak sosial & komunitas |
 
 ## Yang Saya Bangun
 
-**Aplikasi Web (Laravel)** · **Bot Komunitas (Discord & WhatsApp)** · **Analisis Data & SPK**
+**Aplikasi Web (Laravel)** · **Bot Komunitas (Discord & WhatsApp)** · **Analisis Data & SPK** · **Konten Gaming**
 
 ## Teknologi
 
@@ -57,6 +68,18 @@ orang: aplikasi web, bot komunitas, sampai tool pengolahan data.
 
 > Sebagian repositori masih privat. Kalau mau lihat detail salah satu proyek, tinggal hubungi aku lewat GitHub.
 
+## Dunia Gaming
+
+Gaming bukan cuma hobi, tapi tempat aku belajar hal teknis: modding, mencatat build,
+membandingkan statistik, sampai mengedit video gameplay.
+
+- 🐉 **Monster Hunter series** — World, Rise: Sunbreak, Frontier Z, XX, dan menantikan Wilds
+- 🌌 **HoYoverse** — Honkai: Star Rail, Zenless Zone Zero, Honkai Impact 3rd
+- ⚔️ **Lainnya** — Wuthering Waves, Punishing: Gray Raven, Genshin Impact, Black Desert Mobile,
+  Arknights: Endfield, Delta Force, Resident Evil, AdventureQuest Worlds
+- 🏇 **Kasual** — Uma Musume: Pretty Derby
+- 🧩 Di luar layar: biliar, board game, dan UNO bareng teman
+
 ## Sedang Dipelajari
 
 - Integrasi **LLM** dan embedding pada bot komunitas
@@ -64,16 +87,24 @@ orang: aplikasi web, bot komunitas, sampai tool pengolahan data.
 - Audit sistem informasi dan tata kelola TI
 - Menulis kode yang rapi, teruji, dan enak dibaca orang lain
 
+## Prinsip Kerja
+
+> Bukti dulu, baru klaim: kalau bilang "berhasil", harus ada output perintah yang nyata.
+>
+> Ulangi pengecekan untuk hal kecil yang mudah terlewat.
+>
+> Jangan menebak data: lebih baik kosong dan ditandai daripada dikarang.
+
 ## Di Luar Koding
 
-- 🎮 Game: Honkai: Star Rail, Zenless Zone Zero, Monster Hunter, Arknights: Endfield, dan lainnya
 - 📺 Anime & kultur Jepang, sesekali datang ke event seperti Comifuro
 - 🐱 Menyayangi (dan merawat) kucing peliharaan
-- 🎱 Biliar, board game, dan UNO bareng teman
+- 🎬 Editing video dan desain 3D sebagai selingan kreatif
 
 ## Kontak
 
 - GitHub: [@EruZerion](https://github.com/EruZerion)
+- YouTube: [@Arfan-Jordan_Nalole](https://www.youtube.com/@Arfan-Jordan_Nalole)
 
 <div align="center">
 
