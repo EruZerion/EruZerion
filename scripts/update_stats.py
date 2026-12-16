@@ -101,7 +101,7 @@ def main() -> None:
 | 📅 Commit 12 bulan terakhir | **{year}** |
 | 📦 Repo publik | **{len([r for r in repos if not r.get('private')])}** |
 
-<sub>Diperbarui otomatis tiap jam oleh GitHub Actions · terakhir: {now}</sub>
+<sub>Diperbarui otomatis tiap hari oleh GitHub Actions · terakhir: {now}</sub>
 {END}"""
 
     with open(README, encoding="utf-8") as fh:
