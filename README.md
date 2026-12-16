@@ -526,11 +526,11 @@ Atau cukup klik dua kali `JALANKAN_ZENITH.bat` lalu pilih menu 1 atau 2.
 ## ❓ FAQ
 
 <details>
-<summary><b>Kenapa repo-ku banyak yang privat?</b></summary>
+<summary><b>Di mana aku bisa lihat semua proyekku?</b></summary>
 
-Beberapa proyek masih dipakai untuk tugas/kegiatan dan sedang dirapikan. Kalau kamu tertarik
-dengan salah satunya, hubungi aku lewat GitHub - aku senang membahas atau membagikan bagian
-yang sekiranya aman.
+Semua proyek sekarang publik di [GitHub](https://github.com/EruZerion?tab=repositories) -
+termasuk NEXTEAM, ZENITH, CarRental, dan TOKOONLINE. Kalau tertarik pada salah satunya,
+tinggal buka atau hubungi aku.
 </details>
 
 <details>
@@ -648,8 +648,8 @@ Hal-hal yang sering kepakai dan terus aku pakai:
 | CarRental | Web · Manajemen | Selesai (tugas) |
 | TOKOONLINE | Web · Latihan | Belajar |
 
-Karena sebagian besar repo privat, grafik kontribusi GitHub mungkin terlihat sepi -
-tapi commit-nya tetap tercatat di dalam repo privat tersebut.
+Semua repo sekarang publik, jadi grafik kontribusi GitHub otomatis terisi dari commit
+di repo-repo tersebut.
 
 ---
 
