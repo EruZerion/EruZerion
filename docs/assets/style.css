@@ -206,6 +206,14 @@ code, kbd { font-family: var(--mono); }
 }
 
 .hero-sub { font-family: var(--mono); font-size: clamp(16px, 2.4vw, 24px); color: var(--muted); font-weight: 400; min-height: 1.6em; }
+
+.hero-fullname {
+  margin: -2px 0 14px;
+  font-size: clamp(13px, 1.6vw, 16px);
+  color: var(--muted);
+}
+.hero-fullname strong { color: var(--text); font-weight: 700; }
+.hero-fullname span { font-family: var(--mono); font-size: .85em; opacity: .85; }
 .caret { color: var(--cyan); animation: blink 1s steps(1) infinite; }
 @keyframes blink { 50% { opacity: 0; } }
 
@@ -512,6 +520,34 @@ blockquote { margin: 0; font-size: 15px; color: var(--muted); border-left: 2px s
 }
 .dock-socials a:hover { transform: translateY(-4px) scale(1.05); border-color: var(--violet); background: var(--surface-2); }
 .copy-btn { margin: 4px auto 0; }
+
+/* ---------- identitas ---------- */
+.identity-card {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 10px 22px;
+  backdrop-filter: blur(8px);
+}
+.identity-row {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 0;
+  border-bottom: 1px dashed var(--border);
+  flex-wrap: wrap;
+}
+.identity-row:last-child { border-bottom: none; }
+.identity-label {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--muted);
+  min-width: 150px;
+}
+.identity-row strong { font-size: 15px; }
 
 /* ---------- footer ---------- */
 .footer {
