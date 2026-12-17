@@ -4,143 +4,265 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>SiryuzerioN · Portofolio Arfan Jordan</title>
-  <meta name="description" content="Portofolio Muhammad Arfan Jordan Nalole (EruZerion) - mahasiswa Sistem Informasi, web developer, dan pembuat bot Discord/WhatsApp." />
-  <meta name="theme-color" content="#0b0714" />
+  <meta name="description" content="Portofolio futuristik Muhammad Arfan Jordan Nalole (EruZerion) - mahasiswa Sistem Informasi, web developer, dan pembuat bot Discord/WhatsApp." />
+  <meta name="theme-color" content="#05030d" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/style.css" />
 </head>
 <body>
-  <div class="glow glow-a" aria-hidden="true"></div>
-  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="spotlight" id="spotlight" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+  <div class="orb orb-1" aria-hidden="true"></div>
+  <div class="orb orb-2" aria-hidden="true"></div>
+  <div class="orb orb-3" aria-hidden="true"></div>
 
-  <header class="nav">
-    <a class="brand" href="#home"><span class="brand-mark">S</span> SiryuzerioN</a>
-    <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false">☰</button>
-    <nav class="nav-links" id="navLinks">
-      <a href="#about">Tentang</a>
-      <a href="#skills">Skill</a>
-      <a href="#projects">Proyek</a>
-      <a href="#journey">Perjalanan</a>
-      <a href="#contact">Kontak</a>
+  <!-- ============ DOCK NAV ============ -->
+  <header class="dock-wrap">
+    <nav class="dock" aria-label="Navigasi utama">
+      <a class="dock-brand" href="#home"><span class="brand-mark">S</span><span class="dock-name">SiryuzerioN</span></a>
+      <div class="dock-links">
+        <a href="#about" data-nav>About</a>
+        <a href="#skills" data-nav>Skills</a>
+        <a href="#projects" data-nav>Projects</a>
+        <a href="#terminal" data-nav>Terminal</a>
+        <a href="#journey" data-nav>Journey</a>
+        <a href="#contact" data-nav>Contact</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Ganti tema" title="Ganti tema">◐</button>
     </nav>
   </header>
 
   <main>
+    <!-- ============ HERO ============ -->
     <section class="hero" id="home">
-      <div class="hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="dot"></span> Available for collab</p>
-          <h1>
-            Halo, aku <span class="gradient">Arfan</span><br />
-            <span class="type-wrap"><span id="typing"></span><span class="caret">|</span></span>
+      <div class="meteors" aria-hidden="true">
+        <span class="meteor m1"></span><span class="meteor m2"></span><span class="meteor m3"></span>
+        <span class="meteor m4"></span><span class="meteor m5"></span><span class="meteor m6"></span>
+      </div>
+
+      <div class="hero-inner">
+        <div class="hero-left">
+          <p class="pill fade-up"><span class="pulse-dot"></span> Open for collaboration · Bekasi, ID</p>
+
+          <h1 class="hero-title">
+            <span class="fade-word" style="--d:.1s">Halo,</span>
+            <span class="fade-word" style="--d:.2s">aku</span>
+            <span class="fade-word gradient" style="--d:.3s">Arfan</span>
           </h1>
+
+          <h2 class="hero-sub">
+            <span class="type-wrap"><span id="typing"></span><span class="caret">▌</span></span>
+          </h2>
+
           <p class="lead">
-            Mahasiswa <strong>Sistem Informasi</strong> di UBSI, membangun aplikasi web dengan
-            <strong>Laravel</strong> dan bot komunitas untuk <strong>Discord</strong> &
-            <strong>WhatsApp</strong>. Suka mengubah masalah kecil yang berulang menjadi tool yang rapi.
+            Mahasiswa <strong>Sistem Informasi</strong> di UBSI · membangun aplikasi web dengan
+            <strong>Laravel</strong> dan bot komunitas untuk <strong>Discord</strong> &amp;
+            <strong>WhatsApp</strong> · suka mengubah masalah kecil yang berulang menjadi tool rapi.
           </p>
+
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#projects">Lihat Proyek</a>
-            <a class="btn btn-ghost" href="https://github.com/EruZerion" target="_blank" rel="noopener">GitHub ↗</a>
+            <a class="btn btn-primary magnetic" href="#projects">Lihat Proyek <span>↗</span></a>
+            <a class="btn btn-ghost magnetic" href="https://github.com/EruZerion" target="_blank" rel="noopener">
+              <img src="https://cdn.simpleicons.org/github/white" alt="" width="16" height="16" /> GitHub
+            </a>
           </div>
-          <div class="monogram-row" aria-hidden="true">
-            <span class="chip">Laravel</span>
-            <span class="chip">Python</span>
-            <span class="chip">Node.js</span>
-            <span class="chip">MySQL</span>
-            <span class="chip">Tailwind</span>
+
+          <div class="hero-stats">
+            <div class="stat"><strong class="counter" data-stat="repos" data-suffix="">0</strong><span>Repo</span></div>
+            <div class="stat"><strong class="counter" data-stat="stars">0</strong><span>Bintang</span></div>
+            <div class="stat"><strong class="counter" data-stat="followers">0</strong><span>Followers</span></div>
+            <div class="stat"><strong class="counter" data-stat="following">0</strong><span>Following</span></div>
           </div>
         </div>
 
-        <aside class="hero-card">
-          <div class="avatar">AJ</div>
-          <h2>Muhammad Arfan Jordan Nalole</h2>
-          <p class="muted">EruZerion · OKEZ · Sir-Nalole</p>
-          <dl class="quick">
-            <div><dt>Status</dt><dd>Mahasiswa S1 Sistem Informasi</dd></div>
-            <div><dt>Kampus</dt><dd>Universitas Bina Sarana Informatika</dd></div>
-            <div><dt>Lokasi</dt><dd>Bekasi, Indonesia</dd></div>
-            <div><dt>Fokus</dt><dd>Web & bot development</dd></div>
-          </dl>
-          <div class="live" id="liveStats" data-user="EruZerion">
-            <div class="live-item"><strong data-stat="repos">–</strong><span>repo</span></div>
-            <div class="live-item"><strong data-stat="stars">–</strong><span>bintang</span></div>
-            <div class="live-item"><strong data-stat="followers">–</strong><span>followers</span></div>
-            <div class="live-item"><strong data-stat="following">–</strong><span>following</span></div>
+        <div class="hero-right">
+          <div class="orbit" aria-hidden="true">
+            <div class="orbit-ring ring-1"><span class="sat"></span></div>
+            <div class="orbit-ring ring-2"><span class="sat"></span></div>
+            <div class="orbit-ring ring-3"><span class="sat"></span></div>
+            <div class="orbit-core">
+              <span class="core-initials">AJ</span>
+              <span class="core-glow"></span>
+            </div>
+            <img class="orbit-icon oi-1" src="https://cdn.simpleicons.org/laravel/FF2D20" alt="Laravel" width="22" height="22" />
+            <img class="orbit-icon oi-2" src="https://cdn.simpleicons.org/python/3776AB" alt="Python" width="22" height="22" />
+            <img class="orbit-icon oi-3" src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="JavaScript" width="22" height="22" />
+            <img class="orbit-icon oi-4" src="https://cdn.simpleicons.org/mysql/4479A1" alt="MySQL" width="22" height="22" />
           </div>
-          <p class="tiny" id="liveNote">Angka diambil langsung dari GitHub API.</p>
-        </aside>
+          <div class="hero-card-mini">
+            <span class="mini-label">current focus</span>
+            <p>Skripsi · Web &amp; Bot Development</p>
+            <div class="mini-bar"><span></span></div>
+          </div>
+        </div>
       </div>
-      <a class="scroll-hint" href="#about">scroll ↓</a>
+
+      <a class="scroll-cue" href="#about"><span>scroll</span><span class="mouse"></span></a>
     </section>
 
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee">
+        <div class="marquee-track">
+          <img src="https://cdn.simpleicons.org/php/777BB4" alt="" /><span>PHP</span>
+          <img src="https://cdn.simpleicons.org/laravel/FF2D20" alt="" /><span>Laravel</span>
+          <img src="https://cdn.simpleicons.org/livewire/4B275F" alt="" /><span>Livewire</span>
+          <img src="https://cdn.simpleicons.org/python/3776AB" alt="" /><span>Python</span>
+          <img src="https://cdn.simpleicons.org/discord/5865F2" alt="" /><span>discord.py</span>
+          <img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="" /><span>JavaScript</span>
+          <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" alt="" /><span>Node.js</span>
+          <img src="https://cdn.simpleicons.org/whatsapp/25D366" alt="" /><span>Baileys</span>
+          <img src="https://cdn.simpleicons.org/mysql/4479A1" alt="" /><span>MySQL</span>
+          <img src="https://cdn.simpleicons.org/sqlite/003B57" alt="" /><span>SQLite</span>
+          <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" alt="" /><span>Tailwind</span>
+          <img src="https://cdn.simpleicons.org/git/F05032" alt="" /><span>Git</span>
+          <img src="https://cdn.simpleicons.org/github/white" alt="" /><span>GitHub</span>
+          <img src="https://cdn.simpleicons.org/blender/E87D0D" alt="" /><span>Blender</span>
+          <!-- duplikat untuk loop mulus -->
+          <img src="https://cdn.simpleicons.org/php/777BB4" alt="" /><span>PHP</span>
+          <img src="https://cdn.simpleicons.org/laravel/FF2D20" alt="" /><span>Laravel</span>
+          <img src="https://cdn.simpleicons.org/livewire/4B275F" alt="" /><span>Livewire</span>
+          <img src="https://cdn.simpleicons.org/python/3776AB" alt="" /><span>Python</span>
+          <img src="https://cdn.simpleicons.org/discord/5865F2" alt="" /><span>discord.py</span>
+          <img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="" /><span>JavaScript</span>
+          <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" alt="" /><span>Node.js</span>
+          <img src="https://cdn.simpleicons.org/whatsapp/25D366" alt="" /><span>Baileys</span>
+          <img src="https://cdn.simpleicons.org/mysql/4479A1" alt="" /><span>MySQL</span>
+          <img src="https://cdn.simpleicons.org/sqlite/003B57" alt="" /><span>SQLite</span>
+          <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" alt="" /><span>Tailwind</span>
+          <img src="https://cdn.simpleicons.org/git/F05032" alt="" /><span>Git</span>
+          <img src="https://cdn.simpleicons.org/github/white" alt="" /><span>GitHub</span>
+          <img src="https://cdn.simpleicons.org/blender/E87D0D" alt="" /><span>Blender</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT / BENTO ============ -->
     <section class="section" id="about">
-      <p class="section-label">01 — Tentang</p>
-      <h2 class="section-title">Belajar dengan membangun hal yang benar-benar dipakai.</h2>
-      <div class="about-grid">
-        <div class="card">
-          <h3>Ringkas</h3>
+      <p class="section-label">01 <span>//</span> About</p>
+      <h2 class="section-title">Belajar dengan membangun hal yang <span class="gradient">benar-benar dipakai</span>.</h2>
+
+      <div class="bento">
+        <article class="bento-card span-2 reveal">
+          <span class="bento-icon">✦</span>
+          <h3>Siapa aku</h3>
           <p>
-            Aku mahasiswa Sistem Informasi yang paling cepat belajar saat membangun sesuatu: aplikasi web
-            untuk tugas dan organisasi, bot yang menemani grup chat sehari-hari, sampai tool kecil untuk
-            merapikan data yang tadinya dikerjakan manual.
+            Mahasiswa Sistem Informasi di Universitas Bina Sarana Informatika. Paling cepat belajar
+            saat membangun sesuatu: aplikasi web untuk tugas dan organisasi, bot yang menemani grup
+            chat, sampai tool kecil untuk merapikan data yang tadinya manual.
           </p>
-          <p>
-            Selain ngoding, aku gamer dan kreator konten kecil di YouTube - merekam gameplay, mengedit
-            sendiri, sesekali membuat aset 3D di Blender.
-          </p>
-        </div>
-        <div class="card">
+          <p>Selain ngoding, aku gamer dan kreator konten kecil di YouTube.</p>
+        </article>
+
+        <article class="bento-card reveal">
+          <span class="bento-icon">◉</span>
+          <h3>Status</h3>
+          <p class="bento-big">Skripsi</p>
+          <p class="muted">S1 Sistem Informasi · UBSI</p>
+        </article>
+
+        <article class="bento-card reveal">
+          <span class="bento-icon">⌖</span>
+          <h3>Lokasi</h3>
+          <p class="bento-big">Bekasi, ID</p>
+          <p class="muted">WIB · GMT+7</p>
+        </article>
+
+        <article class="bento-card reveal">
+          <span class="bento-icon">◈</span>
+          <h3>Sedang dipelajari</h3>
+          <div class="chips">
+            <span class="chip">LLM integration</span>
+            <span class="chip">MCDM / TOPSIS</span>
+            <span class="chip">IT audit</span>
+            <span class="chip">UML</span>
+          </div>
+        </article>
+
+        <article class="bento-card reveal">
+          <span class="bento-icon">♟</span>
+          <h3>Di luar layar</h3>
+          <div class="chips">
+            <span class="chip">Monster Hunter</span>
+            <span class="chip">anime</span>
+            <span class="chip">kucing</span>
+            <span class="chip">biliar</span>
+            <span class="chip">board game</span>
+          </div>
+        </article>
+
+        <article class="bento-card span-2 reveal">
+          <span class="bento-icon">❝</span>
           <h3>Prinsip</h3>
-          <ul class="checks">
-            <li>Bukti dulu, baru klaim - "berhasil" harus ada output nyata.</li>
-            <li>Ulangi pengecekan untuk hal kecil yang mudah terlewat.</li>
-            <li>Jangan menebak data: lebih baik kosong dan ditandai.</li>
-            <li>Perbaikan kecil yang aman &gt; bongkar total.</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>Minat</h3>
-          <p>
-            SPK/MCDM (TOPSIS), pengolahan data, integrasi AI/LLM, analisis sistem (UML, COBIT 2019),
-            server & administrasi Ubuntu, juga komunitas game dan modding.
-          </p>
-        </div>
+          <blockquote>Bukti dulu, baru klaim. Jangan menebak data. Ulangi pengecekan untuk hal kecil.</blockquote>
+        </article>
       </div>
     </section>
 
+    <!-- ============ SKILLS ============ -->
     <section class="section" id="skills">
-      <p class="section-label">02 — Skill</p>
-      <h2 class="section-title">Perkakas yang sering kupakai.</h2>
-      <div class="skills-grid">
-        <div class="skill-card">
-          <span class="skill-icon">▣</span>
-          <h3>Web</h3>
-          <p>Laravel · Livewire · Blade · Tailwind CSS · Vite · PHP</p>
-        </div>
-        <div class="skill-card">
-          <span class="skill-icon">⌘</span>
-          <h3>Bot</h3>
-          <p>discord.py · Baileys · Node.js · WhatsApp/ Discord API</p>
-        </div>
-        <div class="skill-card">
-          <span class="skill-icon">◫</span>
-          <h3>Data</h3>
-          <p>MySQL · SQLite · Query optimization · Excel export/import</p>
-        </div>
-        <div class="skill-card">
-          <span class="skill-icon">◈</span>
-          <h3>Lainnya</h3>
-          <p>Python · Git &amp; GitHub · Blender · Premiere Pro · UML</p>
-        </div>
+      <p class="section-label">02 <span>//</span> Skills</p>
+      <h2 class="section-title">Perkakas yang sering <span class="gradient">kupakai</span>.</h2>
+
+      <div class="skills">
+        <article class="skill reveal">
+          <div class="skill-head"><img src="https://cdn.simpleicons.org/laravel/FF2D20" alt="" width="26" height="26" /><h3>Web Development</h3></div>
+          <p>Laravel · Livewire · Blade · Tailwind · Vite · PHP</p>
+          <div class="bar"><span style="--v:90%"></span></div>
+        </article>
+
+        <article class="skill reveal">
+          <div class="skill-head"><img src="https://cdn.simpleicons.org/discord/5865F2" alt="" width="26" height="26" /><h3>Bot Development</h3></div>
+          <p>discord.py · Baileys · Node.js · REST bridge</p>
+          <div class="bar"><span style="--v:85%"></span></div>
+        </article>
+
+        <article class="skill reveal">
+          <div class="skill-head"><img src="https://cdn.simpleicons.org/mysql/4479A1" alt="" width="26" height="26" /><h3>Data &amp; Database</h3></div>
+          <p>MySQL · SQLite · query optimization · Excel export/import</p>
+          <div class="bar"><span style="--v:80%"></span></div>
+        </article>
+
+        <article class="skill reveal">
+          <div class="skill-head"><img src="https://cdn.simpleicons.org/python/3776AB" alt="" width="26" height="26" /><h3>Python</h3></div>
+          <p>Scripting · pengolahan data · bot · otomasi</p>
+          <div class="bar"><span style="--v:78%"></span></div>
+        </article>
+
+        <article class="skill reveal">
+          <div class="skill-head"><img src="https://cdn.simpleicons.org/git/F05032" alt="" width="26" height="26" /><h3>Git &amp; GitHub</h3></div>
+          <p>Branch · PR · review · Actions · dokumentasi repo</p>
+          <div class="bar"><span style="--v:82%"></span></div>
+        </article>
+
+        <article class="skill reveal">
+          <div class="skill-head"><img src="https://cdn.simpleicons.org/blender/E87D0D" alt="" width="26" height="26" /><h3>Multimedia</h3></div>
+          <p>Blender (shading 3D) · Premiere Pro · encoding H.264/HEVC</p>
+          <div class="bar"><span style="--v:65%"></span></div>
+        </article>
+
+        <article class="skill reveal">
+          <div class="skill-head"><img src="https://cdn.simpleicons.org/diagramsdotnet/F08705" alt="" width="26" height="26" /><h3>Analisis Sistem</h3></div>
+          <p>UML (PlantUML) · SDLC · Agile · COBIT 2019</p>
+          <div class="bar"><span style="--v:70%"></span></div>
+        </article>
+
+        <article class="skill reveal">
+          <div class="skill-head"><img src="https://cdn.simpleicons.org/ubuntu/E95420" alt="" width="26" height="26" /><h3>Infrastruktur</h3></div>
+          <p>Subnetting Cisco · Ubuntu Server · FlyEnv/Laragon</p>
+          <div class="bar"><span style="--v:60%"></span></div>
+        </article>
       </div>
     </section>
 
+    <!-- ============ PROJECTS ============ -->
     <section class="section" id="projects">
-      <p class="section-label">03 — Proyek</p>
-      <h2 class="section-title">Beberapa yang pernah kubangun.</h2>
+      <p class="section-label">03 <span>//</span> Projects</p>
+      <h2 class="section-title">Beberapa yang pernah <span class="gradient">kubangun</span>.</h2>
+
       <div class="filter" id="filter">
         <button class="filter-btn active" data-filter="all">Semua</button>
         <button class="filter-btn" data-filter="web">Web</button>
@@ -149,96 +271,129 @@
       </div>
 
       <div class="projects" id="projectGrid">
-        <article class="project" data-tags="web data">
-          <div class="project-top"><span class="project-emoji">🧠</span><span class="tag">Featured</span></div>
+        <article class="project tilt featured" data-tags="web data">
+          <div class="project-shine"></div>
+          <div class="project-top">
+            <span class="project-emoji">🧠</span>
+            <span class="tag">Featured</span>
+          </div>
           <h3>NEXTEAM</h3>
           <p>Sistem pendukung keputusan pembentukan tim proyek mahasiswa dengan metode TOPSIS, lengkap dengan laporan ekspor/impor Excel.</p>
           <ul class="tags"><li>Laravel 11</li><li>Livewire</li><li>TOPSIS</li><li>SQLite</li></ul>
         </article>
 
-        <article class="project" data-tags="bot">
+        <article class="project tilt" data-tags="bot">
+          <div class="project-shine"></div>
           <div class="project-top"><span class="project-emoji">🤖</span><span class="tag">Monorepo</span></div>
           <h3>ZENITH</h3>
           <p>Ekosistem dua bot: Discord (hunt, achievement, REST bridge) dan WhatsApp (20 minigame, AI chat multi-provider, king of the group).</p>
-          <ul class="tags"><li>discord.py</li><li>Baileys</li><li>Node.js</li><li>SQLite</li></ul>
+          <ul class="tags"><li>discord.py</li><li>Baileys</li><li>Node.js</li></ul>
         </article>
 
-        <article class="project" data-tags="web">
+        <article class="project tilt" data-tags="web">
+          <div class="project-shine"></div>
           <div class="project-top"><span class="project-emoji">🚗</span><span class="tag">Tugas</span></div>
           <h3>CarRental</h3>
-          <p>Aplikasi manajemen rental mobil: armada, penyewa, transaksi, pembayaran Midtrans Snap, login Google, dan laporan cetak.</p>
-          <ul class="tags"><li>Laravel 10</li><li>MySQL</li><li>Midtrans</li><li>Socialite</li></ul>
+          <p>Manajemen rental mobil: armada, penyewa, transaksi, pembayaran Midtrans Snap, login Google, dan laporan cetak.</p>
+          <ul class="tags"><li>Laravel 10</li><li>MySQL</li><li>Midtrans</li></ul>
         </article>
 
-        <article class="project" data-tags="web">
+        <article class="project tilt" data-tags="web">
+          <div class="project-shine"></div>
           <div class="project-top"><span class="project-emoji">🐐</span><span class="tag">Kuliah</span></div>
           <h3>WEBQURBAN</h3>
-          <p>Website laporan data qurban: CRUD peserta, manajemen user, dashboard admin, serta export Excel dan PDF.</p>
-          <ul class="tags"><li>Laravel 10</li><li>MySQL</li><li>dompdf</li><li>Tailwind</li></ul>
+          <p>Website laporan data qurban: CRUD peserta, manajemen user, dashboard admin, export Excel dan PDF.</p>
+          <ul class="tags"><li>Laravel 10</li><li>MySQL</li><li>dompdf</li></ul>
         </article>
 
-        <article class="project" data-tags="web">
+        <article class="project tilt" data-tags="web">
+          <div class="project-shine"></div>
           <div class="project-top"><span class="project-emoji">🛒</span><span class="tag">Latihan</span></div>
           <h3>TOKOONLINE</h3>
           <p>Latihan dasar Laravel: routing, controller, Blade, dan CRUD anggota untuk toko online sederhana.</p>
           <ul class="tags"><li>Laravel 10</li><li>MySQL</li><li>Blade</li></ul>
         </article>
 
-        <article class="project" data-tags="web data">
+        <article class="project tilt" data-tags="web data">
+          <div class="project-shine"></div>
           <div class="project-top"><span class="project-emoji">✨</span><span class="tag">Profil</span></div>
           <h3>GitHub Profile</h3>
           <p>Profil GitHub yang dirawat otomatis: statistik harian via Actions, portofolio ini, dan dokumentasi proyek.</p>
-          <ul class="tags"><li>Markdown</li><li>GitHub Actions</li><li>HTML/CSS/JS</li></ul>
+          <ul class="tags"><li>Markdown</li><li>Actions</li><li>JS</li></ul>
         </article>
       </div>
     </section>
 
+    <!-- ============ TERMINAL ============ -->
+    <section class="section" id="terminal">
+      <p class="section-label">04 <span>//</span> Terminal</p>
+      <h2 class="section-title">Coba ketik sesuatu di <span class="gradient">terminal</span> ini.</h2>
+
+      <div class="terminal reveal" id="terminalBox">
+        <div class="terminal-bar">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="terminal-title">haxx@nexteam: ~</span>
+        </div>
+        <div class="terminal-body" id="terminalBody" aria-live="polite"></div>
+        <form class="terminal-input-row" id="terminalForm" autocomplete="off">
+          <span class="prompt">➜ ~</span>
+          <input id="terminalInput" class="terminal-input" placeholder="ketik: help" aria-label="Perintah terminal" />
+        </form>
+      </div>
+      <p class="hint">Perintah tersedia: <code>help</code> · <code>whoami</code> · <code>skills</code> · <code>projects</code> · <code>contact</code> · <code>clear</code></p>
+    </section>
+
+    <!-- ============ JOURNEY ============ -->
     <section class="section" id="journey">
-      <p class="section-label">04 — Perjalanan</p>
-      <h2 class="section-title">Dari rasa penasaran ke proyek nyata.</h2>
+      <p class="section-label">05 <span>//</span> Journey</p>
+      <h2 class="section-title">Dari rasa penasaran ke <span class="gradient">proyek nyata</span>.</h2>
+
       <ol class="timeline">
-        <li>
-          <span class="when">Awal</span>
-          <div><h3>Rasa penasaran</h3><p>Mulai dari game, mod, dan pertanyaan "kenapa bisa jalan begini?"</p></div>
-        </li>
-        <li>
-          <span class="when">Kuliah</span>
-          <div><h3>S1 Sistem Informasi · UBSI</h3><p>Database, pemrograman web, analisis sistem, dan tata kelola TI.</p></div>
-        </li>
-        <li>
-          <span class="when">Praktik</span>
-          <div><h3>Praktik kerja lapangan</h3><p>Mengolah data administrasi di instansi pemerintahan desa.</p></div>
-        </li>
-        <li>
-          <span class="when">Membangun</span>
-          <div><h3>NEXTEAM &amp; ZENITH</h3><p>SPK TOPSIS untuk pemilihan tim, dan ekosistem bot Discord + WhatsApp.</p></div>
-        </li>
-        <li>
-          <span class="when">Sekarang</span>
-          <div><h3>Skripsi &amp; merawat repo</h3><p>Menyelesaikan studi sambil terus membangun dan mendokumentasikan proyek.</p></div>
-        </li>
+        <li class="reveal"><span class="when">Awal</span><div><h3>Rasa penasaran</h3><p>Mulai dari game, mod, dan pertanyaan "kenapa bisa jalan begini?"</p></div></li>
+        <li class="reveal"><span class="when">Kuliah</span><div><h3>S1 Sistem Informasi · UBSI</h3><p>Database, pemrograman web, analisis sistem, dan tata kelola TI.</p></div></li>
+        <li class="reveal"><span class="when">Praktik</span><div><h3>Praktik kerja lapangan</h3><p>Mengolah data administrasi di instansi pemerintahan desa.</p></div></li>
+        <li class="reveal"><span class="when">Membangun</span><div><h3>NEXTEAM &amp; ZENITH</h3><p>SPK TOPSIS untuk pemilihan tim, dan ekosistem bot Discord + WhatsApp.</p></div></li>
+        <li class="reveal"><span class="when">Sekarang</span><div><h3>Skripsi &amp; merawat repo</h3><p>Menyelesaikan studi sambil terus membangun dan mendokumentasikan proyek.</p></div></li>
       </ol>
     </section>
 
-    <section class="section contact" id="contact">
-      <p class="section-label">05 — Kontak</p>
-      <h2 class="section-title">Mari terhubung.</h2>
-      <p class="lead center">Terbuka untuk diskusi, kolaborasi proyek kampus, atau ngobrol soal game dan bot.</p>
-      <div class="contact-links">
-        <a href="https://github.com/EruZerion" target="_blank" rel="noopener">GitHub <span>↗</span></a>
-        <a href="https://www.youtube.com/@Arfan-Jordan_Nalole" target="_blank" rel="noopener">YouTube <span>↗</span></a>
-        <a href="https://instagram.com/_arfan.jordan_nalole_" target="_blank" rel="noopener">Instagram <span>↗</span></a>
-        <a href="https://facebook.com/marfan.jordannalole" target="_blank" rel="noopener">Facebook <span>↗</span></a>
-        <a href="https://x.com/GMARFANJ" target="_blank" rel="noopener">X <span>↗</span></a>
-        <a href="https://www.nexusmods.com/profile/ROKEZMAN" target="_blank" rel="noopener">NexusMods <span>↗</span></a>
+    <!-- ============ ACTIVITY ============ -->
+    <section class="section" id="activity">
+      <p class="section-label">06 <span>//</span> Activity</p>
+      <h2 class="section-title">Jejak aktivitas <span class="gradient">terbaru</span>.</h2>
+
+      <div class="activity reveal">
+        <div class="heatmap" id="heatmap" aria-label="Aktivitas 20 hari terakhir"></div>
+        <div class="activity-legend"><span>20 hari terakhir dari event publik GitHub</span><span class="legend-scale">rendah ▢▣▤▥▦ tinggi</span></div>
+        <ul class="events" id="eventList"></ul>
       </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <p class="section-label">07 <span>//</span> Contact</p>
+      <h2 class="section-title center">Mari <span class="gradient">terhubung</span>.</h2>
+      <p class="lead center">Terbuka untuk diskusi, kolaborasi proyek kampus, atau ngobrol soal game dan bot.</p>
+
+      <div class="dock-socials">
+        <a href="https://github.com/EruZerion" target="_blank" rel="noopener" aria-label="GitHub"><img src="https://cdn.simpleicons.org/github/white" alt="GitHub" width="22" height="22" /></a>
+        <a href="https://www.youtube.com/@Arfan-Jordan_Nalole" target="_blank" rel="noopener" aria-label="YouTube"><img src="https://cdn.simpleicons.org/youtube/FF0000" alt="YouTube" width="22" height="22" /></a>
+        <a href="https://instagram.com/_arfan.jordan_nalole_" target="_blank" rel="noopener" aria-label="Instagram"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" width="22" height="22" /></a>
+        <a href="https://facebook.com/marfan.jordannalole" target="_blank" rel="noopener" aria-label="Facebook"><img src="https://cdn.simpleicons.org/facebook/1877F2" alt="Facebook" width="22" height="22" /></a>
+        <a href="https://x.com/GMARFANJ" target="_blank" rel="noopener" aria-label="X"><img src="https://cdn.simpleicons.org/x/white" alt="X" width="22" height="22" /></a>
+        <a href="https://www.nexusmods.com/profile/ROKEZMAN" target="_blank" rel="noopener" aria-label="NexusMods"><img src="https://cdn.simpleicons.org/nexusmods/DA8E00" alt="NexusMods" width="22" height="22" /></a>
+      </div>
+
+      <button class="btn btn-ghost copy-btn" id="copyBtn" data-copy="https://github.com/EruZerion">Salin link GitHub ⧉</button>
     </section>
   </main>
 
   <footer class="footer">
     <p>© <span id="year">2026</span> SiryuzerioN · Arfan Jordan · Dibuat dengan HTML, CSS, dan JS murni.</p>
-    <p class="tiny">Hosted on GitHub Pages · <a href="https://github.com/EruZerion/EruZerion">source ↗</a></p>
+    <p class="tiny">Hosted on GitHub Pages · <a href="https://github.com/EruZerion/EruZerion">source ↗</a> · Tekan <kbd>↑</kbd><kbd>↑</kbd><kbd>↓</kbd><kbd>↓</kbd> untuk kejutan</p>
   </footer>
+
+  <div class="konami-toast" id="konamiToast" role="status" aria-live="polite"></div>
 
   <script src="assets/script.js"></script>
 </body>
