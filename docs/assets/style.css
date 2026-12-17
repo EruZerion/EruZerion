@@ -552,8 +552,6 @@ blockquote { margin: 0; font-size: 15px; color: var(--muted); border-left: 2px s
 /* ---------- lore ---------- */
 .core-companion {
   position: absolute;
-  right: -14px;
-  bottom: -10px;
   width: 44px;
   height: 44px;
   border-radius: 50%;
@@ -562,6 +560,8 @@ blockquote { margin: 0; font-size: 15px; color: var(--muted); border-left: 2px s
   box-shadow: 0 0 18px rgba(139, 92, 246, .7);
   animation: float 6s ease-in-out infinite;
 }
+.core-haxx { right: -14px; bottom: -10px; }
+.core-me { left: -14px; top: -10px; animation-delay: -3s; box-shadow: 0 0 18px rgba(34, 211, 238, .7); }
 .lore-grid { display: grid; grid-template-columns: 300px 1fr; gap: 20px; align-items: start; }
 .lore-card {
   border: 1px solid var(--border);
