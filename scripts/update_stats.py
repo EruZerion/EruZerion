@@ -16,10 +16,11 @@ OWNER = os.environ.get("GH_OWNER", "EruZerion")
 README = os.environ.get("README_PATH", "README.md")
 API = "https://api.github.com"
 HEADERS = {
-    "Authorization": f"Bearer {TOKEN}",
     "Accept": "application/vnd.github+json",
     "User-Agent": "zenith-profile-stats",
 }
+if TOKEN:
+    HEADERS["Authorization"] = f"Bearer {TOKEN}"
 START = "<!-- STATS:START -->"
 END = "<!-- STATS:END -->"
 
@@ -42,30 +43,15 @@ def safe(fn, default="-"):
 
 
 def list_repos() -> list[dict]:
+    # The Actions GITHUB_TOKEN is an installation token, not a user token, so
+    # /user/repos answers 403. The public per-user endpoint works with any token.
     repos, page = [], 1
     while True:
-        batch, _ = get(f"/user/repos?per_page=100&page={page}&affiliation=owner")
+        batch, _ = get(f"/users/{OWNER}/repos?type=owner&per_page=100&page={page}")
         repos += batch
         if len(batch) < 100:
             return repos
         page += 1
-
-
-def total_commits(repos: list[dict]) -> int:
-    total = 0
-    for repo in repos:
-        try:
-            _, headers = get(f"/repos/{OWNER}/{repo['name']}/commits?author={OWNER}&per_page=1")
-            link = headers.get("Link", "")
-            match = re.search(r'[?&]page=(\d+)>;\s*rel="last"', link)
-            if match:
-                total += int(match.group(1))
-            else:
-                data, _ = get(f"/repos/{OWNER}/{repo['name']}/commits?author={OWNER}&per_page=1")
-                total += 1 if data else 0
-        except urllib.error.HTTPError:
-            continue
-    return total
 
 
 def search_count(query: str) -> int:
@@ -73,19 +59,27 @@ def search_count(query: str) -> int:
     return int(data.get("total_count", 0))
 
 
-def commits_last_year() -> int:
-    since = (datetime.now(timezone.utc) - timedelta(days=365)).strftime("%Y-%m-%d")
-    data, _ = get(
-        "/search/commits?q=" + urllib.parse.quote(f"author:{OWNER} author-date:>{since}") + "&per_page=1",
-        accept="application/vnd.github+json",
-    )
+def commit_search_count(query: str) -> int:
+    data, _ = get("/search/commits?q=" + urllib.parse.quote(query) + "&per_page=1")
     return int(data.get("total_count", 0))
 
 
+def total_commits() -> int:
+    # Same source as commits_last_year so the all-time total is never smaller.
+    return commit_search_count(f"author:{OWNER}")
+
+
+def commits_last_year() -> int:
+    since = (datetime.now(timezone.utc) - timedelta(days=365)).strftime("%Y-%m-%d")
+    return commit_search_count(f"author:{OWNER} author-date:>{since}")
+
+
 def main() -> None:
-    repos = safe(list_repos, []) or []
+    repos = safe(list_repos, None)
+    if repos is None:
+        raise SystemExit("gagal mengambil daftar repo; README tidak diubah")
     stars = safe(lambda: sum(r.get("stargazers_count", 0) for r in repos), 0)
-    commits = safe(lambda: total_commits(repos), 0)
+    commits = safe(total_commits, 0)
     prs = safe(lambda: search_count(f"is:pr author:{OWNER}"), 0)
     issues = safe(lambda: search_count(f"is:issue author:{OWNER}"), 0)
     year = safe(commits_last_year, 0)
