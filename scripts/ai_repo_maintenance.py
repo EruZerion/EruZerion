@@ -41,6 +41,8 @@ FORBIDDEN = {"NEXTEAM", "ZENITH-BOT-SOCIAL-MEDIA", "CarRental", "WEBQURBAN", "TO
 
 TOKEN = os.environ.get("GH_PAT", "")
 OPENROUTER_KEYS = [k.strip() for k in os.environ.get("OPENROUTER_API_KEY", "").split(",") if k.strip()]
+KILO_KEYS = [k.strip() for k in os.environ.get("KILO_API_KEY", "").split(",") if k.strip()]
+KILO_URL = os.environ.get("KILO_BASE_URL", "https://ai-gateway.kilo.ai/api/v1/chat/completions")
 DRY_RUN = os.environ.get("DRY_RUN", "").lower() in {"1", "true", "yes"}
 FORCED_REPO = os.environ.get("TARGET_REPO", "").strip()
 
@@ -100,8 +102,6 @@ def list_dir(repo: str, path: str = ""):
 
 
 def llm(prompt: str) -> str | None:
-    if not OPENROUTER_KEYS:
-        die("OPENROUTER_API_KEY tidak diset")
     payload = json.dumps({
         "model": MODEL,
         "messages": [
@@ -111,31 +111,41 @@ def llm(prompt: str) -> str | None:
         "temperature": 0.4,
         "max_tokens": 1600,
     }).encode()
+
+    providers = []
+    if KILO_KEYS:
+        providers.append(("kilo", KILO_URL, KILO_KEYS))
+    if OPENROUTER_KEYS:
+        providers.append(("openrouter", OPENROUTER_URL, OPENROUTER_KEYS))
+    if not providers:
+        die("Tidak ada API key LLM (KILO_API_KEY / OPENROUTER_API_KEY)")
+
     last_code = None
-    for index, key in enumerate(OPENROUTER_KEYS):
-        req = urllib.request.Request(OPENROUTER_URL, data=payload, method="POST", headers={
-            "Authorization": f"Bearer {key}",
-            "Content-Type": "application/json",
-            "X-Title": "EruZerion repo maintenance",
-        })
-        try:
-            with urllib.request.urlopen(req, timeout=120) as resp:
-                data = json.loads(resp.read())
-        except urllib.error.HTTPError as exc:
-            detail = exc.read().decode("utf-8", "replace")[:160]
-            if exc.code in (401, 402, 403, 429):
-                print(f"  key[{index}] gagal (HTTP {exc.code}), coba key berikutnya...")
-                last_code = exc.code
-                continue
-            die(f"OpenRouter HTTP {exc.code}: {detail}")
-        except Exception as exc:  # noqa: BLE001
-            die(f"OpenRouter error: {exc}")
-        choices = data.get("choices") or []
-        if not choices:
-            die(f"OpenRouter tidak mengembalikan pilihan: {str(data)[:300]}")
-        print(f"  key[{index}] berhasil.")
-        return choices[0]["message"]["content"].strip()
-    print(f"SKIP: semua key OpenRouter gagal/limit (HTTP terakhir {last_code}). Tidak ada yang diubah.")
+    for provider_name, url, keys in providers:
+        for index, key in enumerate(keys):
+            req = urllib.request.Request(url, data=payload, method="POST", headers={
+                "Authorization": f"Bearer {key}",
+                "Content-Type": "application/json",
+                "X-Title": "EruZerion repo maintenance",
+            })
+            try:
+                with urllib.request.urlopen(req, timeout=120) as resp:
+                    data = json.loads(resp.read())
+            except urllib.error.HTTPError as exc:
+                detail = exc.read().decode("utf-8", "replace")[:160]
+                if exc.code in (401, 402, 403, 429):
+                    print(f"  {provider_name} key[{index}] gagal (HTTP {exc.code}), lanjut...")
+                    last_code = exc.code
+                    continue
+                die(f"{provider_name} HTTP {exc.code}: {detail}")
+            except Exception as exc:  # noqa: BLE001
+                die(f"{provider_name} error: {exc}")
+            choices = data.get("choices") or []
+            if not choices:
+                die(f"{provider_name} tidak mengembalikan pilihan: {str(data)[:300]}")
+            print(f"  {provider_name} key[{index}] berhasil.")
+            return choices[0]["message"]["content"].strip()
+    print(f"SKIP: semua provider/key gagal (HTTP terakhir {last_code}). Tidak ada yang diubah.")
     return None
 
 
