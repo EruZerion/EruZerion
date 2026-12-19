@@ -1,12 +1,12 @@
 <!-- ============================================================
-     SiryuzerioN · Profile README
+     EruZerion · Profile README
      Dikelola MANUAL oleh EruZerion.
      Blok statistik otomatis DINONAKTIFKAN pada 19 Des 2026
      agar isi tidak berubah tanpa perintah pemilik.
      ============================================================ -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:05030d,50:7c3aed,100:22d3ee&height=180&section=header&text=SiryuzerioN&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=34&desc=Portofolio%20%26%20Lab%20Kode%20Arfan%20Jordan&descAlignY=54&descSize=16" alt="Header SiryuzerioN" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:05030d,50:7c3aed,100:22d3ee&height=180&section=header&text=EruZerion&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=34&desc=Portofolio%20%C2%B7%20Lab%20Kode%20%C2%B7%20Arfan%20Jordan&descAlignY=54&descSize=16" alt="Header EruZerion" />
 </p>
 
 <p align="center">
@@ -38,7 +38,9 @@
 
 ## 📚 Navigasi Cepat
 
-<table>
+<div align="center">
+
+<table style="margin: 0 auto; width: max-content; max-width: 100%;">
   <tr>
     <td width="50%" valign="top">
 
@@ -96,6 +98,8 @@
     </td>
   </tr>
 </table>
+
+</div>
 
 ---
 
@@ -677,5 +681,5 @@ Semua layanan di atas hanya menghasilkan **gambar** dari data publik GitHub; tid
 </p>
 
 <p align="center">
-  <sub>© 2026 SiryuzerioN · Arfan Jordan · Dibuat manual dengan HTML, CSS, dan JS murni.</sub>
+  <sub>© 2026 EruZerion · Arfan Jordan · Dibuat manual dengan HTML, CSS, dan JS murni.</sub>
 </p>
