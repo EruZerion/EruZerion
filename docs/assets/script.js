@@ -37,11 +37,17 @@
   const themeToggle = $('#themeToggle');
   const savedTheme = localStorage.getItem('siryuz-theme');
   if (savedTheme) document.documentElement.dataset.theme = savedTheme;
+  const syncThemeToggle = (theme) => {
+    if (!themeToggle) return;
+    themeToggle.textContent = theme === 'light' ? '☀' : '◐';
+    themeToggle.setAttribute('aria-pressed', String(theme === 'light'));
+  };
+  syncThemeToggle(document.documentElement.dataset.theme);
   themeToggle?.addEventListener('click', () => {
     const next = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
     document.documentElement.dataset.theme = next;
     localStorage.setItem('siryuz-theme', next);
-    themeToggle.textContent = next === 'light' ? '☀' : '◐';
+    syncThemeToggle(next);
   });
 
   /* ---------- 4. Typing effect ---------- */
@@ -130,7 +136,10 @@
   filter?.addEventListener('click', (e) => {
     const btn = e.target.closest('.filter-btn');
     if (!btn) return;
-    $$('.filter-btn', filter).forEach((b) => b.classList.toggle('active', b === btn));
+    $$('.filter-btn', filter).forEach((b) => {
+      b.classList.toggle('active', b === btn);
+      b.setAttribute('aria-pressed', String(b === btn));
+    });
     const wanted = btn.dataset.filter;
     $$('.project', grid).forEach((card) => {
       const tags = (card.dataset.tags || '').split(/\s+/);
@@ -262,7 +271,7 @@
     } catch (err) {
       btn.textContent = 'Gagal menyalin';
     }
-    setTimeout(() => (btn.textContent = 'Salin link GitHub ⧉'), 1800);
+    setTimeout(() => (btn.innerHTML = 'Salin link GitHub <span aria-hidden="true">⧉</span>'), 1800);
   });
 
   /* ---------- 14. Easter egg konami ---------- */

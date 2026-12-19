@@ -3,15 +3,89 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>SiryuzerioN · Portofolio Arfan Jordan</title>
-  <meta name="description" content="Portofolio futuristik Muhammad Arfan Jordan Nalole (EruZerion) - mahasiswa Sistem Informasi, web developer, dan pembuat bot Discord/WhatsApp." />
+  <title>Arfan Jordan (EruZerion) · Web &amp; Bot Developer · Portofolio SiryuzerioN</title>
+  <meta name="description" content="Portofolio Muhammad Arfan Jordan Nalole (EruZerion), mahasiswa Sistem Informasi UBSI di Bekasi: web developer Laravel dan pembuat bot Discord/WhatsApp. Lihat proyek NEXTEAM, ZENITH, dan lainnya." />
+  <meta name="author" content="Muhammad Arfan Jordan Nalole" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="color-scheme" content="dark light" />
   <meta name="theme-color" content="#05030d" />
+  <link rel="canonical" href="https://eruzerion.github.io/EruZerion/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%238b5cf6'/%3E%3Ctext x='16' y='23' font-family='sans-serif' font-size='20' font-weight='900' text-anchor='middle' fill='%2305030d'%3ES%3C/text%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="assets/arfan-avatar.png" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:site_name" content="SiryuzerioN" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:url" content="https://eruzerion.github.io/EruZerion/" />
+  <meta property="og:title" content="Arfan Jordan (EruZerion) · Web &amp; Bot Developer" />
+  <meta property="og:description" content="Mahasiswa Sistem Informasi UBSI yang membangun aplikasi web Laravel dan bot komunitas Discord &amp; WhatsApp." />
+  <meta property="og:image" content="https://eruzerion.github.io/EruZerion/assets/arfan-avatar.png" />
+  <meta property="og:image:width" content="256" />
+  <meta property="og:image:height" content="256" />
+  <meta property="og:image:alt" content="Avatar Arfan Jordan" />
+  <meta property="profile:first_name" content="Arfan" />
+  <meta property="profile:last_name" content="Nalole" />
+  <meta property="profile:username" content="EruZerion" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:site" content="@GMARFANJ" />
+  <meta name="twitter:creator" content="@GMARFANJ" />
+  <meta name="twitter:title" content="Arfan Jordan (EruZerion) · Web &amp; Bot Developer" />
+  <meta name="twitter:description" content="Mahasiswa Sistem Informasi UBSI yang membangun aplikasi web Laravel dan bot komunitas Discord &amp; WhatsApp." />
+  <meta name="twitter:image" content="https://eruzerion.github.io/EruZerion/assets/arfan-avatar.png" />
+  <meta name="twitter:image:alt" content="Avatar Arfan Jordan" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://eruzerion.github.io/EruZerion/",
+    "inLanguage": "id",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Muhammad Arfan Jordan Nalole",
+      "alternateName": ["Arfan Jordan", "EruZerion", "OKEZ", "Sir-Nalole", "GMARFANJ", "ROKEZMAN"],
+      "jobTitle": "Web & Bot Developer",
+      "image": "https://eruzerion.github.io/EruZerion/assets/arfan-avatar.png",
+      "url": "https://eruzerion.github.io/EruZerion/",
+      "address": { "@type": "PostalAddress", "addressLocality": "Bekasi", "addressCountry": "ID" },
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universitas Bina Sarana Informatika" },
+      "knowsAbout": ["Laravel", "PHP", "Livewire", "Python", "discord.py", "Node.js", "Baileys", "MySQL", "SQLite", "TOPSIS"],
+      "sameAs": [
+        "https://github.com/EruZerion",
+        "https://www.youtube.com/@Arfan-Jordan_Nalole",
+        "https://instagram.com/_arfan.jordan_nalole_",
+        "https://facebook.com/marfan.jordannalole",
+        "https://x.com/GMARFANJ",
+        "https://www.nexusmods.com/profile/ROKEZMAN"
+      ]
+    }
+  }
+  </script>
+
+  <!-- Terapkan tema tersimpan sebelum render agar tidak berkedip -->
+  <script>
+    try {
+      var t = localStorage.getItem('siryuz-theme');
+      if (t) document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://cdn.simpleicons.org" />
+  <link rel="preconnect" href="https://api.github.com" crossorigin />
+  <!-- Font dimuat tanpa memblokir render; fallback sistem tampil dulu (display=swap) -->
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&family=Orbitron:wght@500;700;900&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&family=Orbitron:wght@500;700;900&display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&family=Orbitron:wght@500;700;900&display=swap" /></noscript>
   <link rel="stylesheet" href="assets/style.css" />
+  <script src="assets/script.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Langsung ke konten</a>
   <div class="spotlight" id="spotlight" aria-hidden="true"></div>
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
   <div class="grid-bg" aria-hidden="true"></div>
@@ -22,7 +96,7 @@
   <!-- ============ DOCK NAV ============ -->
   <header class="dock-wrap">
     <nav class="dock" aria-label="Navigasi utama">
-      <a class="dock-brand" href="#home"><span class="brand-mark">S</span><span class="dock-name">SiryuzerioN</span></a>
+      <a class="dock-brand" href="#home" aria-label="SiryuzerioN, kembali ke atas"><span class="brand-mark" aria-hidden="true">S</span><span class="dock-name">SiryuzerioN</span></a>
       <div class="dock-links">
         <a href="#home" data-nav>Home</a>
         <a href="#about" data-nav>About</a>
@@ -34,13 +108,13 @@
         <a href="#contact" data-nav>Contact</a>
         <a href="#lore" data-nav>Lore</a>
       </div>
-      <button class="theme-toggle" id="themeToggle" aria-label="Ganti tema" title="Ganti tema">◐</button>
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Mode terang" aria-pressed="false" title="Ganti tema">◐</button>
     </nav>
   </header>
 
-  <main>
+  <main id="main" tabindex="-1">
 <!-- ============ 00 · HOME / HERO ============ -->
-    <section class="hero" id="home">
+    <section class="hero" id="home" aria-labelledby="home-title">
       <div class="meteors" aria-hidden="true">
         <span class="meteor m1"></span><span class="meteor m2"></span><span class="meteor m3"></span>
         <span class="meteor m4"></span><span class="meteor m5"></span><span class="meteor m6"></span>
@@ -48,10 +122,10 @@
 
       <div class="hero-inner">
         <div class="hero-left">
-          <p class="section-label fade-up">00 <span>//</span> Home</p>
-          <p class="pill fade-up"><span class="pulse-dot"></span> Open for collaboration · Bekasi, ID</p>
+          <p class="section-label fade-up">00 <span aria-hidden="true">//</span> Home</p>
+          <p class="pill fade-up"><span class="pulse-dot" aria-hidden="true"></span> Open for collaboration · Bekasi, ID</p>
 
-          <h1 class="hero-title">
+          <h1 class="hero-title" id="home-title">
             <span class="fade-word" style="--d:.1s">Halo,</span>
             <span class="fade-word" style="--d:.2s">aku</span>
             <span class="fade-word gradient" style="--d:.3s">Arfan</span>
@@ -63,7 +137,8 @@
           </p>
 
           <h2 class="hero-sub">
-            <span class="type-wrap"><span id="typing"></span><span class="caret">▌</span></span>
+            <span class="sr-only">Web Developer, Bot Builder, Sistem Informasi, Gaming Content Creator</span>
+            <span class="type-wrap" aria-hidden="true"><span id="typing"></span><span class="caret">▌</span></span>
           </h2>
 
           <p class="lead">
@@ -73,13 +148,13 @@
           </p>
 
           <div class="hero-actions">
-            <a class="btn btn-primary magnetic" href="#projects">Lihat Proyek <span>↗</span></a>
-            <a class="btn btn-ghost magnetic" href="https://github.com/EruZerion" target="_blank" rel="noopener">
+            <a class="btn btn-primary magnetic" href="#projects">Lihat Proyek <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-ghost magnetic" href="https://github.com/EruZerion" target="_blank" rel="noopener me" aria-label="GitHub (tab baru)">
               <img src="https://cdn.simpleicons.org/github/white" alt="" width="16" height="16" /> GitHub
             </a>
           </div>
 
-          <div class="hero-stats">
+          <div class="hero-stats" role="group" aria-label="Statistik GitHub">
             <div class="stat"><strong class="counter" data-stat="repos" data-suffix="">0</strong><span>Repo</span></div>
             <div class="stat"><strong class="counter" data-stat="stars">0</strong><span>Bintang</span></div>
             <div class="stat"><strong class="counter" data-stat="followers">0</strong><span>Followers</span></div>
@@ -95,8 +170,8 @@
             <div class="orbit-core">
               <span class="core-initials">AJ</span>
               <span class="core-glow"></span>
-              <img class="core-companion core-haxx" src="assets/haxx-avatar.png" alt="Haxxor Prometheus" width="44" height="44" />
-              <img class="core-companion core-me" src="assets/arfan-avatar.png" alt="Arfan Jordan" width="44" height="44" />
+              <img class="core-companion core-haxx" src="assets/haxx-avatar-96.webp" alt="" width="44" height="44" decoding="async" />
+              <img class="core-companion core-me" src="assets/arfan-avatar-96.webp" alt="" width="44" height="44" decoding="async" />
             </div>
             <img class="orbit-icon oi-1" src="https://cdn.simpleicons.org/laravel/FF2D20" alt="Laravel" width="22" height="22" />
             <img class="orbit-icon oi-2" src="https://cdn.simpleicons.org/python/3776AB" alt="Python" width="22" height="22" />
@@ -111,52 +186,52 @@
         </div>
       </div>
 
-      <a class="scroll-cue" href="#about"><span>scroll</span><span class="mouse"></span></a>
+      <a class="scroll-cue" href="#about" aria-label="Gulir ke bagian About"><span aria-hidden="true">scroll</span><span class="mouse" aria-hidden="true"></span></a>
     </section>
 <!-- ============ MARQUEE ============ -->
     <div class="marquee-wrap" aria-hidden="true">
       <div class="marquee">
         <div class="marquee-track">
-          <img src="https://cdn.simpleicons.org/php/777BB4" alt="" /><span>PHP</span>
-          <img src="https://cdn.simpleicons.org/laravel/FF2D20" alt="" /><span>Laravel</span>
-          <img src="https://cdn.simpleicons.org/livewire/4B275F" alt="" /><span>Livewire</span>
-          <img src="https://cdn.simpleicons.org/python/3776AB" alt="" /><span>Python</span>
-          <img src="https://cdn.simpleicons.org/discord/5865F2" alt="" /><span>discord.py</span>
-          <img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="" /><span>JavaScript</span>
-          <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" alt="" /><span>Node.js</span>
-          <img src="https://cdn.simpleicons.org/whatsapp/25D366" alt="" /><span>Baileys</span>
-          <img src="https://cdn.simpleicons.org/mysql/4479A1" alt="" /><span>MySQL</span>
-          <img src="https://cdn.simpleicons.org/sqlite/003B57" alt="" /><span>SQLite</span>
-          <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" alt="" /><span>Tailwind</span>
-          <img src="https://cdn.simpleicons.org/git/F05032" alt="" /><span>Git</span>
-          <img src="https://cdn.simpleicons.org/github/white" alt="" /><span>GitHub</span>
-          <img src="https://cdn.simpleicons.org/blender/E87D0D" alt="" /><span>Blender</span>
+          <img src="https://cdn.simpleicons.org/php/777BB4" alt="" width="18" height="18" loading="lazy" decoding="async" /><span>PHP</span>
+          <img src="https://cdn.simpleicons.org/laravel/FF2D20" alt="" width="18" height="18" loading="lazy" decoding="async" /><span>Laravel</span>
+          <img src="https://cdn.simpleicons.org/livewire/4B275F" alt="" width="18" height="18" loading="lazy" decoding="async" /><span>Livewire</span>
+          <img src="https://cdn.simpleicons.org/python/3776AB" alt="" width="18" height="18" loading="lazy" decoding="async" /><span>Python</span>
+          <img src="https://cdn.simpleicons.org/discord/5865F2" alt="" width="18" height="18" loading="lazy" decoding="async" /><span>discord.py</span>
+          <img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="" width="18" height="18" loading="lazy" decoding="async" /><span>JavaScript</span>
+          <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" alt="" width="18" height="18" loading="lazy" decoding="async" /><span>Node.js</span>
+          <img src="https://cdn.simpleicons.org/whatsapp/25D366" alt="" width="18" height="18" loading="lazy" decoding="async" /><span>Baileys</span>
+          <img src="https://cdn.simpleicons.org/mysql/4479A1" alt="" width="18" height="18" loading="lazy" decoding="async" /><span>MySQL</span>
+          <img src="https://cdn.simpleicons.org/sqlite/003B57" alt="" width="18" height="18" loading="lazy" decoding="async" /><span>SQLite</span>
+          <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" alt="" width="18" height="18" loading="lazy" decoding="async" /><span>Tailwind</span>
+          <img src="https://cdn.simpleicons.org/git/F05032" alt="" width="18" height="18" loading="lazy" decoding="async" /><span>Git</span>
+          <img src="https://cdn.simpleicons.org/github/white" alt="" width="18" height="18" loading="lazy" decoding="async" /><span>GitHub</span>
+          <img src="https://cdn.simpleicons.org/blender/E87D0D" alt="" width="18" height="18" loading="lazy" decoding="async" /><span>Blender</span>
           <!-- duplikat untuk loop mulus -->
-          <img src="https://cdn.simpleicons.org/php/777BB4" alt="" /><span>PHP</span>
-          <img src="https://cdn.simpleicons.org/laravel/FF2D20" alt="" /><span>Laravel</span>
-          <img src="https://cdn.simpleicons.org/livewire/4B275F" alt="" /><span>Livewire</span>
-          <img src="https://cdn.simpleicons.org/python/3776AB" alt="" /><span>Python</span>
-          <img src="https://cdn.simpleicons.org/discord/5865F2" alt="" /><span>discord.py</span>
-          <img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="" /><span>JavaScript</span>
-          <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" alt="" /><span>Node.js</span>
-          <img src="https://cdn.simpleicons.org/whatsapp/25D366" alt="" /><span>Baileys</span>
-          <img src="https://cdn.simpleicons.org/mysql/4479A1" alt="" /><span>MySQL</span>
-          <img src="https://cdn.simpleicons.org/sqlite/003B57" alt="" /><span>SQLite</span>
-          <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" alt="" /><span>Tailwind</span>
-          <img src="https://cdn.simpleicons.org/git/F05032" alt="" /><span>Git</span>
-          <img src="https://cdn.simpleicons.org/github/white" alt="" /><span>GitHub</span>
-          <img src="https://cdn.simpleicons.org/blender/E87D0D" alt="" /><span>Blender</span>
+          <img src="https://cdn.simpleicons.org/php/777BB4" alt="" width="18" height="18" loading="lazy" decoding="async" /><span>PHP</span>
+          <img src="https://cdn.simpleicons.org/laravel/FF2D20" alt="" width="18" height="18" loading="lazy" decoding="async" /><span>Laravel</span>
+          <img src="https://cdn.simpleicons.org/livewire/4B275F" alt="" width="18" height="18" loading="lazy" decoding="async" /><span>Livewire</span>
+          <img src="https://cdn.simpleicons.org/python/3776AB" alt="" width="18" height="18" loading="lazy" decoding="async" /><span>Python</span>
+          <img src="https://cdn.simpleicons.org/discord/5865F2" alt="" width="18" height="18" loading="lazy" decoding="async" /><span>discord.py</span>
+          <img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="" width="18" height="18" loading="lazy" decoding="async" /><span>JavaScript</span>
+          <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" alt="" width="18" height="18" loading="lazy" decoding="async" /><span>Node.js</span>
+          <img src="https://cdn.simpleicons.org/whatsapp/25D366" alt="" width="18" height="18" loading="lazy" decoding="async" /><span>Baileys</span>
+          <img src="https://cdn.simpleicons.org/mysql/4479A1" alt="" width="18" height="18" loading="lazy" decoding="async" /><span>MySQL</span>
+          <img src="https://cdn.simpleicons.org/sqlite/003B57" alt="" width="18" height="18" loading="lazy" decoding="async" /><span>SQLite</span>
+          <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" alt="" width="18" height="18" loading="lazy" decoding="async" /><span>Tailwind</span>
+          <img src="https://cdn.simpleicons.org/git/F05032" alt="" width="18" height="18" loading="lazy" decoding="async" /><span>Git</span>
+          <img src="https://cdn.simpleicons.org/github/white" alt="" width="18" height="18" loading="lazy" decoding="async" /><span>GitHub</span>
+          <img src="https://cdn.simpleicons.org/blender/E87D0D" alt="" width="18" height="18" loading="lazy" decoding="async" /><span>Blender</span>
         </div>
       </div>
     </div>
 <!-- ============ 01 · ABOUT / BENTO ============ -->
-    <section class="section" id="about">
-      <p class="section-label">01 <span>//</span> About</p>
-      <h2 class="section-title">Belajar dengan membangun hal yang <span class="gradient">benar-benar dipakai</span>.</h2>
+    <section class="section" id="about" aria-labelledby="about-title">
+      <p class="section-label">01 <span aria-hidden="true">//</span> About</p>
+      <h2 class="section-title" id="about-title">Belajar dengan membangun hal yang <span class="gradient">benar-benar dipakai</span>.</h2>
 
       <div class="bento">
         <article class="bento-card span-2 reveal">
-          <span class="bento-icon">✦</span>
+          <span class="bento-icon" aria-hidden="true">✦</span>
           <h3>Siapa aku</h3>
           <p>
             Mahasiswa Sistem Informasi di Universitas Bina Sarana Informatika. Paling cepat belajar
@@ -167,21 +242,21 @@
         </article>
 
         <article class="bento-card reveal">
-          <span class="bento-icon">◉</span>
+          <span class="bento-icon" aria-hidden="true">◉</span>
           <h3>Status</h3>
           <p class="bento-big">Skripsi</p>
           <p class="muted">S1 Sistem Informasi · UBSI</p>
         </article>
 
         <article class="bento-card reveal">
-          <span class="bento-icon">⌖</span>
+          <span class="bento-icon" aria-hidden="true">⌖</span>
           <h3>Lokasi</h3>
           <p class="bento-big">Bekasi, ID</p>
           <p class="muted">WIB · GMT+7</p>
         </article>
 
         <article class="bento-card reveal">
-          <span class="bento-icon">◈</span>
+          <span class="bento-icon" aria-hidden="true">◈</span>
           <h3>Sedang dipelajari</h3>
           <div class="chips">
             <span class="chip">LLM integration</span>
@@ -192,7 +267,7 @@
         </article>
 
         <article class="bento-card reveal">
-          <span class="bento-icon">♟</span>
+          <span class="bento-icon" aria-hidden="true">♟</span>
           <h3>Di luar layar</h3>
           <div class="chips">
             <span class="chip">Monster Hunter</span>
@@ -204,12 +279,12 @@
         </article>
 
         <article class="bento-card span-2 reveal">
-          <span class="bento-icon">❝</span>
+          <span class="bento-icon" aria-hidden="true">❝</span>
           <h3>Prinsip</h3>
           <blockquote>Bukti dulu, baru klaim. Jangan menebak data. Ulangi pengecekan untuk hal kecil.</blockquote>
         </article>
               <article class="bento-card span-4 reveal">
-          <span class="bento-icon">ID</span>
+          <span class="bento-icon" aria-hidden="true">ID</span>
           <h3>Identity</h3>
           <div class="identity-row">
             <span class="identity-label">Nama lengkap</span>
@@ -237,135 +312,135 @@
       </div>
     </section>
 <!-- ============ 02 · SKILLS ============ -->
-    <section class="section" id="skills">
-      <p class="section-label">02 <span>//</span> Skills</p>
-      <h2 class="section-title">Perkakas yang sering <span class="gradient">kupakai</span>.</h2>
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <p class="section-label">02 <span aria-hidden="true">//</span> Skills</p>
+      <h2 class="section-title" id="skills-title">Perkakas yang sering <span class="gradient">kupakai</span>.</h2>
 
       <div class="skills">
         <article class="skill reveal">
-          <div class="skill-head"><img src="https://cdn.simpleicons.org/laravel/FF2D20" alt="" width="26" height="26" /><h3>Web Development</h3></div>
+          <div class="skill-head"><img src="https://cdn.simpleicons.org/laravel/FF2D20" alt="" width="26" height="26" loading="lazy" decoding="async" /><h3>Web Development</h3></div>
           <p>Laravel · Livewire · Blade · Tailwind · Vite · PHP</p>
-          <div class="bar"><span style="--v:90%"></span></div>
+          <div class="bar" role="meter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90" aria-label="Tingkat penguasaan Web Development"><span style="--v:90%"></span></div>
         </article>
 
         <article class="skill reveal">
-          <div class="skill-head"><img src="https://cdn.simpleicons.org/discord/5865F2" alt="" width="26" height="26" /><h3>Bot Development</h3></div>
+          <div class="skill-head"><img src="https://cdn.simpleicons.org/discord/5865F2" alt="" width="26" height="26" loading="lazy" decoding="async" /><h3>Bot Development</h3></div>
           <p>discord.py · Baileys · Node.js · REST bridge</p>
-          <div class="bar"><span style="--v:85%"></span></div>
+          <div class="bar" role="meter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="85" aria-label="Tingkat penguasaan Bot Development"><span style="--v:85%"></span></div>
         </article>
 
         <article class="skill reveal">
-          <div class="skill-head"><img src="https://cdn.simpleicons.org/mysql/4479A1" alt="" width="26" height="26" /><h3>Data &amp; Database</h3></div>
+          <div class="skill-head"><img src="https://cdn.simpleicons.org/mysql/4479A1" alt="" width="26" height="26" loading="lazy" decoding="async" /><h3>Data &amp; Database</h3></div>
           <p>MySQL · SQLite · query optimization · Excel export/import</p>
-          <div class="bar"><span style="--v:80%"></span></div>
+          <div class="bar" role="meter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80" aria-label="Tingkat penguasaan Data &amp; Database"><span style="--v:80%"></span></div>
         </article>
 
         <article class="skill reveal">
-          <div class="skill-head"><img src="https://cdn.simpleicons.org/python/3776AB" alt="" width="26" height="26" /><h3>Python</h3></div>
+          <div class="skill-head"><img src="https://cdn.simpleicons.org/python/3776AB" alt="" width="26" height="26" loading="lazy" decoding="async" /><h3>Python</h3></div>
           <p>Scripting · pengolahan data · bot · otomasi</p>
-          <div class="bar"><span style="--v:78%"></span></div>
+          <div class="bar" role="meter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="78" aria-label="Tingkat penguasaan Python"><span style="--v:78%"></span></div>
         </article>
 
         <article class="skill reveal">
-          <div class="skill-head"><img src="https://cdn.simpleicons.org/git/F05032" alt="" width="26" height="26" /><h3>Git &amp; GitHub</h3></div>
+          <div class="skill-head"><img src="https://cdn.simpleicons.org/git/F05032" alt="" width="26" height="26" loading="lazy" decoding="async" /><h3>Git &amp; GitHub</h3></div>
           <p>Branch · PR · review · Actions · dokumentasi repo</p>
-          <div class="bar"><span style="--v:82%"></span></div>
+          <div class="bar" role="meter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="82" aria-label="Tingkat penguasaan Git &amp; GitHub"><span style="--v:82%"></span></div>
         </article>
 
         <article class="skill reveal">
-          <div class="skill-head"><img src="https://cdn.simpleicons.org/blender/E87D0D" alt="" width="26" height="26" /><h3>Multimedia</h3></div>
+          <div class="skill-head"><img src="https://cdn.simpleicons.org/blender/E87D0D" alt="" width="26" height="26" loading="lazy" decoding="async" /><h3>Multimedia</h3></div>
           <p>Blender (shading 3D) · Premiere Pro · encoding H.264/HEVC</p>
-          <div class="bar"><span style="--v:65%"></span></div>
+          <div class="bar" role="meter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="65" aria-label="Tingkat penguasaan Multimedia"><span style="--v:65%"></span></div>
         </article>
 
         <article class="skill reveal">
-          <div class="skill-head"><img src="https://cdn.simpleicons.org/diagramsdotnet/F08705" alt="" width="26" height="26" /><h3>Analisis Sistem</h3></div>
+          <div class="skill-head"><img src="https://cdn.simpleicons.org/diagramsdotnet/F08705" alt="" width="26" height="26" loading="lazy" decoding="async" /><h3>Analisis Sistem</h3></div>
           <p>UML (PlantUML) · SDLC · Agile · COBIT 2019</p>
-          <div class="bar"><span style="--v:70%"></span></div>
+          <div class="bar" role="meter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="70" aria-label="Tingkat penguasaan Analisis Sistem"><span style="--v:70%"></span></div>
         </article>
 
         <article class="skill reveal">
-          <div class="skill-head"><img src="https://cdn.simpleicons.org/ubuntu/E95420" alt="" width="26" height="26" /><h3>Infrastruktur</h3></div>
+          <div class="skill-head"><img src="https://cdn.simpleicons.org/ubuntu/E95420" alt="" width="26" height="26" loading="lazy" decoding="async" /><h3>Infrastruktur</h3></div>
           <p>Subnetting Cisco · Ubuntu Server · FlyEnv/Laragon</p>
-          <div class="bar"><span style="--v:60%"></span></div>
+          <div class="bar" role="meter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="60" aria-label="Tingkat penguasaan Infrastruktur"><span style="--v:60%"></span></div>
         </article>
       </div>
     </section>
 <!-- ============ 03 · PROJECTS ============ -->
-    <section class="section" id="projects">
-      <p class="section-label">03 <span>//</span> Projects</p>
-      <h2 class="section-title">Beberapa yang pernah <span class="gradient">kubangun</span>.</h2>
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <p class="section-label">03 <span aria-hidden="true">//</span> Projects</p>
+      <h2 class="section-title" id="projects-title">Beberapa yang pernah <span class="gradient">kubangun</span>.</h2>
 
-      <div class="filter" id="filter">
-        <button class="filter-btn active" data-filter="all">Semua</button>
-        <button class="filter-btn" data-filter="web">Web</button>
-        <button class="filter-btn" data-filter="bot">Bot</button>
-        <button class="filter-btn" data-filter="data">Data</button>
+      <div class="filter" id="filter" role="group" aria-label="Filter proyek">
+        <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">Semua</button>
+        <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web</button>
+        <button type="button" class="filter-btn" data-filter="bot" aria-pressed="false">Bot</button>
+        <button type="button" class="filter-btn" data-filter="data" aria-pressed="false">Data</button>
       </div>
 
       <div class="projects" id="projectGrid">
         <article class="project tilt featured" data-tags="web data">
-          <div class="project-shine"></div>
+          <div class="project-shine" aria-hidden="true"></div>
           <div class="project-top">
-            <span class="project-emoji">🧠</span>
+            <span class="project-emoji" aria-hidden="true">🧠</span>
             <span class="tag">Featured</span>
           </div>
           <h3>NEXTEAM</h3>
           <p>Sistem pendukung keputusan pembentukan tim proyek mahasiswa dengan metode TOPSIS, lengkap dengan laporan ekspor/impor Excel.</p>
           <ul class="tags"><li>Laravel 11</li><li>Livewire</li><li>TOPSIS</li><li>SQLite</li></ul>
-          <a class="project-link" href="https://github.com/EruZerion/NEXTEAM" target="_blank" rel="noopener">Lihat repo ↗</a>
+          <a class="project-link" aria-label="Lihat repo NEXTEAM di GitHub (tab baru)" href="https://github.com/EruZerion/NEXTEAM" target="_blank" rel="noopener">Lihat repo <span aria-hidden="true">↗</span></a>
         </article>
 
         <article class="project tilt" data-tags="bot">
-          <div class="project-shine"></div>
-          <div class="project-top"><span class="project-emoji">🤖</span><span class="tag">Monorepo</span></div>
+          <div class="project-shine" aria-hidden="true"></div>
+          <div class="project-top"><span class="project-emoji" aria-hidden="true">🤖</span><span class="tag">Monorepo</span></div>
           <h3>ZENITH</h3>
           <p>Ekosistem dua bot: Discord (hunt, achievement, REST bridge) dan WhatsApp (20 minigame, AI chat multi-provider, king of the group).</p>
           <ul class="tags"><li>discord.py</li><li>Baileys</li><li>Node.js</li></ul>
-          <a class="project-link" href="https://github.com/EruZerion/ZENITH-BOT-SOCIAL-MEDIA" target="_blank" rel="noopener">Lihat repo ↗</a>
+          <a class="project-link" aria-label="Lihat repo ZENITH di GitHub (tab baru)" href="https://github.com/EruZerion/ZENITH-BOT-SOCIAL-MEDIA" target="_blank" rel="noopener">Lihat repo <span aria-hidden="true">↗</span></a>
         </article>
 
         <article class="project tilt" data-tags="web">
-          <div class="project-shine"></div>
-          <div class="project-top"><span class="project-emoji">🚗</span><span class="tag">Tugas</span></div>
+          <div class="project-shine" aria-hidden="true"></div>
+          <div class="project-top"><span class="project-emoji" aria-hidden="true">🚗</span><span class="tag">Tugas</span></div>
           <h3>CarRental</h3>
           <p>Manajemen rental mobil: armada, penyewa, transaksi, pembayaran Midtrans Snap, login Google, dan laporan cetak.</p>
           <ul class="tags"><li>Laravel 10</li><li>MySQL</li><li>Midtrans</li></ul>
-          <a class="project-link" href="https://github.com/EruZerion/CarRental" target="_blank" rel="noopener">Lihat repo ↗</a>
+          <a class="project-link" aria-label="Lihat repo CarRental di GitHub (tab baru)" href="https://github.com/EruZerion/CarRental" target="_blank" rel="noopener">Lihat repo <span aria-hidden="true">↗</span></a>
         </article>
 
         <article class="project tilt" data-tags="web">
-          <div class="project-shine"></div>
-          <div class="project-top"><span class="project-emoji">🐐</span><span class="tag">Kuliah</span></div>
+          <div class="project-shine" aria-hidden="true"></div>
+          <div class="project-top"><span class="project-emoji" aria-hidden="true">🐐</span><span class="tag">Kuliah</span></div>
           <h3>WEBQURBAN</h3>
           <p>Website laporan data qurban: CRUD peserta, manajemen user, dashboard admin, export Excel dan PDF.</p>
           <ul class="tags"><li>Laravel 10</li><li>MySQL</li><li>dompdf</li></ul>
-          <a class="project-link" href="https://github.com/EruZerion/WEBQURBAN" target="_blank" rel="noopener">Lihat repo ↗</a>
+          <a class="project-link" aria-label="Lihat repo WEBQURBAN di GitHub (tab baru)" href="https://github.com/EruZerion/WEBQURBAN" target="_blank" rel="noopener">Lihat repo <span aria-hidden="true">↗</span></a>
         </article>
 
         <article class="project tilt" data-tags="web">
-          <div class="project-shine"></div>
-          <div class="project-top"><span class="project-emoji">🛒</span><span class="tag">Latihan</span></div>
+          <div class="project-shine" aria-hidden="true"></div>
+          <div class="project-top"><span class="project-emoji" aria-hidden="true">🛒</span><span class="tag">Latihan</span></div>
           <h3>TOKOONLINE</h3>
           <p>Latihan dasar Laravel: routing, controller, Blade, dan CRUD anggota untuk toko online sederhana.</p>
           <ul class="tags"><li>Laravel 10</li><li>MySQL</li><li>Blade</li></ul>
-          <a class="project-link" href="https://github.com/EruZerion/TOKOONLINE" target="_blank" rel="noopener">Lihat repo ↗</a>
+          <a class="project-link" aria-label="Lihat repo TOKOONLINE di GitHub (tab baru)" href="https://github.com/EruZerion/TOKOONLINE" target="_blank" rel="noopener">Lihat repo <span aria-hidden="true">↗</span></a>
         </article>
 
         <article class="project tilt" data-tags="web data">
-          <div class="project-shine"></div>
-          <div class="project-top"><span class="project-emoji">✨</span><span class="tag">Profil</span></div>
+          <div class="project-shine" aria-hidden="true"></div>
+          <div class="project-top"><span class="project-emoji" aria-hidden="true">✨</span><span class="tag">Profil</span></div>
           <h3>GitHub Profile</h3>
           <p>Profil GitHub yang dirawat otomatis: statistik harian via Actions, portofolio ini, dan dokumentasi proyek.</p>
           <ul class="tags"><li>Markdown</li><li>Actions</li><li>JS</li></ul>
-          <a class="project-link" href="https://github.com/EruZerion/EruZerion" target="_blank" rel="noopener">Lihat repo ↗</a>
+          <a class="project-link" aria-label="Lihat repo GitHub Profile di GitHub (tab baru)" href="https://github.com/EruZerion/EruZerion" target="_blank" rel="noopener">Lihat repo <span aria-hidden="true">↗</span></a>
         </article>
       </div>
     </section>
 <!-- ============ 04 · JOURNEY ============ -->
-        <section class="section" id="journey">
-          <p class="section-label">04 <span>//</span> Journey</p>
-          <h2 class="section-title">Dari rasa penasaran ke <span class="gradient">proyek nyata</span>.</h2>
+        <section class="section" id="journey" aria-labelledby="journey-title">
+          <p class="section-label">04 <span aria-hidden="true">//</span> Journey</p>
+          <h2 class="section-title" id="journey-title">Dari rasa penasaran ke <span class="gradient">proyek nyata</span>.</h2>
 
           <ol class="timeline">
         <li class="reveal"><span class="when">Awal</span><div><h3>Rasa penasaran</h3><p>Mulai dari game, mod, dan pertanyaan "kenapa bisa jalan begini?"</p></div></li>
@@ -376,59 +451,59 @@
       </ol>
     </section>
 <!-- ============ 05 · ACTIVITY ============ -->
-    <section class="section" id="activity">
-      <p class="section-label">05 <span>//</span> Activity</p>
-      <h2 class="section-title">Jejak aktivitas <span class="gradient">terbaru</span>.</h2>
+    <section class="section" id="activity" aria-labelledby="activity-title">
+      <p class="section-label">05 <span aria-hidden="true">//</span> Activity</p>
+      <h2 class="section-title" id="activity-title">Jejak aktivitas <span class="gradient">terbaru</span>.</h2>
 
       <div class="activity reveal">
-        <div class="heatmap" id="heatmap" aria-label="Aktivitas 20 hari terakhir"></div>
-        <div class="activity-legend"><span>20 hari terakhir dari event publik GitHub</span><span class="legend-scale">rendah ▢▣▤▥▦ tinggi</span></div>
-        <ul class="events" id="eventList"></ul>
+        <div class="heatmap" id="heatmap" role="img" aria-label="Heatmap aktivitas GitHub 20 hari terakhir"></div>
+        <div class="activity-legend"><span>20 hari terakhir dari event publik GitHub</span><span class="legend-scale" aria-hidden="true">rendah ▢▣▤▥▦ tinggi</span></div>
+        <ul class="events" id="eventList" aria-label="Event publik GitHub terbaru" aria-live="polite"></ul>
       </div>
     </section>
 <!-- ============ 06 · TERMINAL ============ -->
-        <section class="section" id="terminal">
-          <p class="section-label">06 <span>//</span> Terminal</p>
-          <h2 class="section-title">Coba ketik sesuatu di <span class="gradient">terminal</span> ini.</h2>
+        <section class="section" id="terminal" aria-labelledby="terminal-title">
+          <p class="section-label">06 <span aria-hidden="true">//</span> Terminal</p>
+          <h2 class="section-title" id="terminal-title">Coba ketik sesuatu di <span class="gradient">terminal</span> ini.</h2>
 
           <div class="terminal reveal" id="terminalBox">
-            <div class="terminal-bar">
+            <div class="terminal-bar" aria-hidden="true">
               <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
               <span class="terminal-title">haxx@nexteam: ~</span>
             </div>
-            <div class="terminal-body" id="terminalBody" aria-live="polite"></div>
-            <form class="terminal-input-row" id="terminalForm" autocomplete="off">
-              <span class="prompt">➜ ~</span>
-              <input id="terminalInput" class="terminal-input" placeholder="ketik: help" aria-label="Perintah terminal" />
+            <div class="terminal-body" id="terminalBody" role="log" aria-live="polite" aria-label="Output terminal"></div>
+            <form class="terminal-input-row" id="terminalForm" autocomplete="off" aria-label="Terminal interaktif">
+              <span class="prompt" aria-hidden="true">➜ ~</span>
+              <input id="terminalInput" class="terminal-input" type="text" placeholder="ketik: help" aria-label="Perintah terminal" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="send" />
             </form>
           </div>
           <p class="hint">Perintah tersedia: <code>help</code> · <code>whoami</code> · <code>skills</code> · <code>projects</code> · <code>contact</code> · <code>clear</code></p>
         </section>
 <!-- ============ 07 · CONTACT ============ -->
-    <section class="section contact" id="contact">
-      <p class="section-label">07 <span>//</span> Contact</p>
-      <h2 class="section-title center">Mari <span class="gradient">terhubung</span>.</h2>
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <p class="section-label">07 <span aria-hidden="true">//</span> Contact</p>
+      <h2 class="section-title center" id="contact-title">Mari <span class="gradient">terhubung</span>.</h2>
       <p class="lead center">Terbuka untuk diskusi, kolaborasi proyek kampus, atau ngobrol soal game dan bot.</p>
 
       <div class="dock-socials">
-        <a href="https://github.com/EruZerion" target="_blank" rel="noopener" aria-label="GitHub"><img src="https://cdn.simpleicons.org/github/white" alt="GitHub" width="22" height="22" /></a>
-        <a href="https://www.youtube.com/@Arfan-Jordan_Nalole" target="_blank" rel="noopener" aria-label="YouTube"><img src="https://cdn.simpleicons.org/youtube/FF0000" alt="YouTube" width="22" height="22" /></a>
-        <a href="https://instagram.com/_arfan.jordan_nalole_" target="_blank" rel="noopener" aria-label="Instagram"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" width="22" height="22" /></a>
-        <a href="https://facebook.com/marfan.jordannalole" target="_blank" rel="noopener" aria-label="Facebook"><img src="https://cdn.simpleicons.org/facebook/1877F2" alt="Facebook" width="22" height="22" /></a>
-        <a href="https://x.com/GMARFANJ" target="_blank" rel="noopener" aria-label="X"><img src="https://cdn.simpleicons.org/x/white" alt="X" width="22" height="22" /></a>
-        <a href="https://www.nexusmods.com/profile/ROKEZMAN" target="_blank" rel="noopener" aria-label="NexusMods"><img src="https://cdn.simpleicons.org/nexusmods/DA8E00" alt="NexusMods" width="22" height="22" /></a>
+        <a href="https://github.com/EruZerion" target="_blank" rel="noopener" aria-label="GitHub (tab baru)"><img src="https://cdn.simpleicons.org/github/white" alt="" width="22" height="22" loading="lazy" decoding="async" /></a>
+        <a href="https://www.youtube.com/@Arfan-Jordan_Nalole" target="_blank" rel="noopener" aria-label="YouTube (tab baru)"><img src="https://cdn.simpleicons.org/youtube/FF0000" alt="" width="22" height="22" loading="lazy" decoding="async" /></a>
+        <a href="https://instagram.com/_arfan.jordan_nalole_" target="_blank" rel="noopener" aria-label="Instagram (tab baru)"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="" width="22" height="22" loading="lazy" decoding="async" /></a>
+        <a href="https://facebook.com/marfan.jordannalole" target="_blank" rel="noopener" aria-label="Facebook (tab baru)"><img src="https://cdn.simpleicons.org/facebook/1877F2" alt="" width="22" height="22" loading="lazy" decoding="async" /></a>
+        <a href="https://x.com/GMARFANJ" target="_blank" rel="noopener" aria-label="X (tab baru)"><img src="https://cdn.simpleicons.org/x/white" alt="" width="22" height="22" loading="lazy" decoding="async" /></a>
+        <a href="https://www.nexusmods.com/profile/ROKEZMAN" target="_blank" rel="noopener" aria-label="NexusMods (tab baru)"><img src="https://cdn.simpleicons.org/nexusmods/DA8E00" alt="" width="22" height="22" loading="lazy" decoding="async" /></a>
       </div>
 
-      <button class="btn btn-ghost copy-btn" id="copyBtn" data-copy="https://github.com/EruZerion">Salin link GitHub ⧉</button>
+      <button type="button" class="btn btn-ghost copy-btn" id="copyBtn" data-copy="https://github.com/EruZerion" aria-live="polite">Salin link GitHub <span aria-hidden="true">⧉</span></button>
     </section>
 <!-- ============ 08 · LORE ============ -->
-    <section class="section lore" id="lore">
-      <p class="section-label">08 <span>//</span> Lore</p>
-      <h2 class="section-title">Tentang <span class="gradient">Haxxie</span>, partner AI yang menemaniku.</h2>
+    <section class="section lore" id="lore" aria-labelledby="lore-title">
+      <p class="section-label">08 <span aria-hidden="true">//</span> Lore</p>
+      <h2 class="section-title" id="lore-title">Tentang <span class="gradient">Haxxie</span>, partner AI yang menemaniku.</h2>
 
       <div class="lore-grid">
         <aside class="lore-card reveal">
-          <img class="lore-avatar" src="assets/haxx-avatar.png" alt="Haxxor Prometheus" width="96" height="96" />
+          <img class="lore-avatar" src="assets/haxx-avatar-192.webp" alt="Ilustrasi avatar Haxxor Prometheus" width="96" height="96" loading="lazy" decoding="async" />
           <h3>Haxxor Prometheus</h3>
           <p class="muted">"Haxx" · Haxxor-chan · my Haxxie</p>
           <div class="chips">
@@ -496,11 +571,9 @@
     </p>
     <p>© <span id="year">2026</span> SiryuzerioN · Arfan Jordan · Dibuat dengan HTML, CSS, dan JS murni.</p>
     <p class="tiny">Partner assistant: <strong>Haxxor Prometheus</strong> (&ldquo;my Haxxie&rdquo;) 💜</p>
-    <p class="tiny">Hosted on GitHub Pages · <a href="https://github.com/EruZerion/EruZerion">source ↗</a> · Tekan <kbd>↑</kbd><kbd>↑</kbd><kbd>↓</kbd><kbd>↓</kbd> untuk kejutan</p>
+    <p class="tiny">Hosted on GitHub Pages · <a href="https://github.com/EruZerion/EruZerion">source <span aria-hidden="true">↗</span></a> · Tekan <kbd>↑</kbd><kbd>↑</kbd><kbd>↓</kbd><kbd>↓</kbd> untuk kejutan</p>
   </footer>
 
   <div class="konami-toast" id="konamiToast" role="status" aria-live="polite"></div>
-
-  <script src="assets/script.js"></script>
 </body>
 </html>
