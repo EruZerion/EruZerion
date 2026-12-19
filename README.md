@@ -38,21 +38,19 @@
 
 ## 📚 Navigasi Cepat
 
-<div align="center">
-  <sub>
-    <strong>Tentang</strong> · <a href="#-tentang-aku">Tentang Aku</a> · <a href="#-fokus-sekarang">Fokus Sekarang</a> · <a href="#-perjalanan">Perjalanan</a>
-    &nbsp;&nbsp;|&nbsp;&nbsp;
-    <strong>Karya</strong> · <a href="#-tech-stack">Tech Stack</a> · <a href="#-statistik-github">Statistik GitHub</a> · <a href="#-proyek-unggulan">Proyek Unggulan</a> · <a href="#-lab-dan-eksperimen">Lab dan Eksperimen</a>
-    <br>
-    <strong>Personal</strong> · <a href="#-di-luar-layar">Di Luar Layar</a> · <a href="#-haxxie">Haxxie</a> · <a href="#-faq">FAQ</a>
-    &nbsp;&nbsp;|&nbsp;&nbsp;
-    <strong>Lain-lain</strong> · <a href="#-terminal">Terminal</a> · <a href="#-kontak">Kontak</a> · <a href="#-catatan">Catatan</a>
-    <br>
-    <strong>Teknis</strong> · <a href="#-struktur-repo-ini">Struktur Repo</a> · <a href="#-menjalankan-portofolio-secara-lokal">Jalankan Lokal</a> · <a href="#-metode--rumus">Metode &amp; Rumus</a>
-    &nbsp;&nbsp;|&nbsp;&nbsp;
-    <strong>Meta</strong> · <a href="#-sorotan-terbaru">Sorotan Terbaru</a> · <a href="#-roadmap">Roadmap</a> · <a href="#-berkontribusi">Berkontribusi</a> · <a href="#-lisensi">Lisensi</a>
-  </sub>
-</div>
+<h3 align="center">
+  <strong>Tentang</strong> · <a href="#-tentang-aku">Tentang Aku</a> · <a href="#-fokus-sekarang">Fokus Sekarang</a> · <a href="#-perjalanan">Perjalanan</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <strong>Karya</strong> · <a href="#-tech-stack">Tech Stack</a> · <a href="#-statistik-github">Statistik GitHub</a> · <a href="#-proyek-unggulan">Proyek Unggulan</a> · <a href="#-lab-dan-eksperimen">Lab dan Eksperimen</a>
+  <br>
+  <strong>Personal</strong> · <a href="#-di-luar-layar">Di Luar Layar</a> · <a href="#-haxxie">Haxxie</a> · <a href="#-faq">FAQ</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <strong>Lain-lain</strong> · <a href="#-terminal">Terminal</a> · <a href="#-kontak">Kontak</a> · <a href="#-catatan">Catatan</a>
+  <br>
+  <strong>Teknis</strong> · <a href="#-struktur-repo-ini">Struktur Repo</a> · <a href="#-menjalankan-portofolio-secara-lokal">Jalankan Lokal</a> · <a href="#-metode--rumus">Metode &amp; Rumus</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <strong>Meta</strong> · <a href="#-sorotan-terbaru">Sorotan Terbaru</a> · <a href="#-roadmap">Roadmap</a> · <a href="#-berkontribusi">Berkontribusi</a> · <a href="#-lisensi">Lisensi</a>
+</h3>
 
 ---
 
