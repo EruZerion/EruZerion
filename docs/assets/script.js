@@ -283,6 +283,23 @@
     }
   });
 
+  /* ---------- 16. Menu dock mobile ---------- */
+  const dockToggle = $('#dockToggle');
+  const dockLinks = $('#dockLinks');
+  if (dockToggle && dockLinks) {
+    const closeMenu = () => {
+      dockLinks.classList.remove('open');
+      dockToggle.setAttribute('aria-expanded', 'false');
+      dockToggle.textContent = '☰';
+    };
+    dockToggle.addEventListener('click', () => {
+      const open = dockLinks.classList.toggle('open');
+      dockToggle.setAttribute('aria-expanded', String(open));
+      dockToggle.textContent = open ? '✕' : '☰';
+    });
+    dockLinks.querySelectorAll('a').forEach((a) => a.addEventListener('click', closeMenu));
+  }
+
   /* ---------- 15. Tahun ---------- */
   const year = $('#year');
   if (year) year.textContent = String(new Date().getFullYear());

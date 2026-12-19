@@ -23,8 +23,8 @@
   <header class="dock-wrap">
     <nav class="dock" aria-label="Navigasi utama">
       <a class="dock-brand" href="#home"><span class="brand-mark">S</span><span class="dock-name">SiryuzerioN</span></a>
-      <a class="dock-cv" href="assets/CV_Muhammad_Arfan_Jordan_Nalole.pdf" target="_blank" rel="noopener" title="Buka CV">Download CV ↓</a>
-      <div class="dock-links">
+      <a class="dock-cv" href="assets/CV_Muhammad_Arfan_Jordan_Nalole.pdf" target="_blank" rel="noopener" title="Buka CV"><span class="cv-long">Download CV</span><span class="cv-short">CV</span> ↓</a>
+      <div class="dock-links" id="dockLinks">
         <a href="#home" data-nav>Home</a>
         <a href="#about" data-nav>About</a>
         <a href="#skills" data-nav>Skills</a>
@@ -36,6 +36,7 @@
         <a href="#contact" data-nav>Contact</a>
         <a href="#lore" data-nav>Lore</a>
       </div>
+      <button class="dock-toggle" id="dockToggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="dockLinks">☰</button>
       <button class="theme-toggle" id="themeToggle" aria-label="Ganti tema" title="Ganti tema">◐</button>
     </nav>
   </header>
@@ -413,7 +414,7 @@
 
   <div class="cert-grid">
     <article class="cert-card reveal">
-      <div class="cert-badge">🏅</div>
+      <img class="cert-thumb" src="assets/certs/thumbs/cyber-security-2020-a.png" alt="Thumbnail sertifikat Cyber Security" loading="lazy" />
       <div class="cert-body">
         <h3>Pelatihan Cyber Security</h3>
         <p class="muted">E-Sertifikat · 2020</p>
@@ -422,7 +423,7 @@
     </article>
 
     <article class="cert-card reveal">
-      <div class="cert-badge">🛡️</div>
+      <img class="cert-thumb" src="assets/certs/thumbs/cyber-security-2020-b.png" alt="Thumbnail sertifikat Cyber Security" loading="lazy" />
       <div class="cert-body">
         <h3>Pelatihan Cyber Security</h3>
         <p class="muted">E-Sertifikat · 2020</p>
@@ -431,7 +432,7 @@
     </article>
 
     <article class="cert-card reveal">
-      <div class="cert-badge">🗄️</div>
+      <img class="cert-thumb" src="assets/certs/thumbs/bnsp-database-administrator.jpg" alt="Thumbnail sertifikat Database Administrator" loading="lazy" />
       <div class="cert-body">
         <h3>Database Administrator</h3>
         <p class="muted">Sertifikat Kompetensi BNSP · LSP UBSI · 2026</p>
@@ -440,7 +441,7 @@
     </article>
 
     <article class="cert-card reveal">
-      <div class="cert-badge">🚀</div>
+      <img class="cert-thumb" src="assets/certs/thumbs/bec-entrepreneur-2023.jpg" alt="Thumbnail sertifikat Seminar Entrepreneur" loading="lazy" />
       <div class="cert-body">
         <h3>Seminar Wajib Entrepreneur</h3>
         <p class="muted">E-Certificate · BSI Entrepreneur Center, UBSI · 2023</p>

@@ -944,4 +944,30 @@ body.party .orb { opacity: .8; }
   transition: background .2s ease, border-color .2s ease, transform .2s ease;
 }
 .dock-cv:hover { background: var(--surface-2); border-color: var(--cyan); transform: translateY(-1px); }
-@media (max-width: 640px) { .dock-cv { display: none; } }
+@media (max-width: 640px) {
+  .dock-cv { margin-left: 8px; padding: 3px 8px; font-size: 10px; }
+  .cv-long { display: none; }
+}
+.cv-short { display: none; }
+@media (max-width: 640px) { .cv-short { display: inline; } }
+
+/* ---------- thumbnail sertifikat ---------- */
+.cert-thumb {
+  width: 84px; height: 84px; flex-shrink: 0;
+  object-fit: contain; background: #fff;
+  border: 1px solid var(--border); border-radius: 8px;
+}
+
+/* ---------- tombol menu dock (mobile) ---------- */
+.dock-toggle {
+  display: none;
+  margin-left: 6px;
+  width: 34px; height: 34px;
+  align-items: center; justify-content: center;
+  border: 1px solid var(--border); border-radius: 10px;
+  background: var(--surface); color: var(--text);
+  font-size: 15px; cursor: pointer;
+  transition: transform .25s ease, background .25s ease;
+}
+.dock-toggle:hover { background: var(--surface-2); }
+@media (max-width: 640px) { .dock-toggle { display: inline-flex; } }
