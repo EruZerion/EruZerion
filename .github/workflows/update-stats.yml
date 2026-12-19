@@ -1,8 +1,8 @@
 name: Update Profile Stats
 
 on:
-  schedule:
-    - cron: '0 0 * * *'   # sekali sehari (UTC) - hindari commit tiap jam yang bikin jejak aktivitas spam
+  # Jadwal otomatis DINONAKTIFKAN pada 19 Des 2026 atas permintaan pemilik.
+  # README profil dikelola manual; jalankan workflow ini hanya bila perlu.
   workflow_dispatch:
 
 permissions:
