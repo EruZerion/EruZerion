@@ -40,7 +40,7 @@ REPOS = [
 FORBIDDEN = {"NEXTEAM", "ZENITH-BOT-SOCIAL-MEDIA", "CarRental", "WEBQURBAN", "TOKOONLINE", "EruZerion"}
 
 TOKEN = os.environ.get("GH_PAT", "")
-OPENROUTER_KEY = os.environ.get("OPENROUTER_API_KEY", "")
+OPENROUTER_KEYS = [k.strip() for k in os.environ.get("OPENROUTER_API_KEY", "").split(",") if k.strip()]
 DRY_RUN = os.environ.get("DRY_RUN", "").lower() in {"1", "true", "yes"}
 FORCED_REPO = os.environ.get("TARGET_REPO", "").strip()
 
@@ -100,7 +100,7 @@ def list_dir(repo: str, path: str = ""):
 
 
 def llm(prompt: str) -> str | None:
-    if not OPENROUTER_KEY:
+    if not OPENROUTER_KEYS:
         die("OPENROUTER_API_KEY tidak diset")
     payload = json.dumps({
         "model": MODEL,
@@ -111,27 +111,32 @@ def llm(prompt: str) -> str | None:
         "temperature": 0.4,
         "max_tokens": 1600,
     }).encode()
-    req = urllib.request.Request(OPENROUTER_URL, data=payload, method="POST", headers={
-        "Authorization": f"Bearer {OPENROUTER_KEY}",
-        "Content-Type": "application/json",
-        "X-Title": "EruZerion repo maintenance",
-    })
-    try:
-        with urllib.request.urlopen(req, timeout=120) as resp:
-            data = json.loads(resp.read())
-    except urllib.error.HTTPError as exc:
-        detail = exc.read().decode("utf-8", "replace")[:200]
-        if exc.code in (402, 429):
-            print(f"SKIP: kuota/kredit OpenRouter tidak tersedia (HTTP {exc.code}). Tidak ada yang diubah.")
-            print(f"      detail: {detail}")
-            return None
-        die(f"OpenRouter HTTP {exc.code}: {detail}")
-    except Exception as exc:  # noqa: BLE001
-        die(f"OpenRouter error: {exc}")
-    choices = data.get("choices") or []
-    if not choices:
-        die(f"OpenRouter tidak mengembalikan pilihan: {str(data)[:300]}")
-    return choices[0]["message"]["content"].strip()
+    last_code = None
+    for index, key in enumerate(OPENROUTER_KEYS):
+        req = urllib.request.Request(OPENROUTER_URL, data=payload, method="POST", headers={
+            "Authorization": f"Bearer {key}",
+            "Content-Type": "application/json",
+            "X-Title": "EruZerion repo maintenance",
+        })
+        try:
+            with urllib.request.urlopen(req, timeout=120) as resp:
+                data = json.loads(resp.read())
+        except urllib.error.HTTPError as exc:
+            detail = exc.read().decode("utf-8", "replace")[:160]
+            if exc.code in (401, 402, 403, 429):
+                print(f"  key[{index}] gagal (HTTP {exc.code}), coba key berikutnya...")
+                last_code = exc.code
+                continue
+            die(f"OpenRouter HTTP {exc.code}: {detail}")
+        except Exception as exc:  # noqa: BLE001
+            die(f"OpenRouter error: {exc}")
+        choices = data.get("choices") or []
+        if not choices:
+            die(f"OpenRouter tidak mengembalikan pilihan: {str(data)[:300]}")
+        print(f"  key[{index}] berhasil.")
+        return choices[0]["message"]["content"].strip()
+    print(f"SKIP: semua key OpenRouter gagal/limit (HTTP terakhir {last_code}). Tidak ada yang diubah.")
+    return None
 
 
 def slugify(text: str) -> str:
