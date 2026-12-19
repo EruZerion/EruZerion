@@ -910,3 +910,25 @@ body.party .orb { opacity: .8; }
   .events li { flex-wrap: wrap; gap: 2px 10px; }
   .events .ev-type { min-width: 0; width: 100%; }
 }
+
+/* ---------- galeri sertifikat ---------- */
+.cert-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+.cert-card {
+  display: flex; gap: 14px; align-items: center;
+  border: 1px solid var(--border); background: var(--surface);
+  border-radius: var(--radius); padding: 18px;
+  transition: transform .25s ease, border-color .25s ease, background .25s ease;
+}
+.cert-card:hover { transform: translateY(-4px); border-color: rgba(34, 211, 238, .5); background: var(--surface-2); }
+.cert-badge { font-size: 28px; line-height: 1; }
+.cert-body h3 { margin: 0 0 4px; font-size: 15px; color: var(--violet-soft); }
+.cert-body p { margin: 0 0 10px; font-size: 13px; }
+.cert-btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-family: var(--mono); font-size: 12px;
+  border: 1px solid var(--border); border-radius: 999px;
+  padding: 5px 12px; color: var(--text);
+  transition: background .2s ease, border-color .2s ease;
+}
+.cert-btn:hover { background: var(--surface-2); border-color: var(--violet); }
+@media (max-width: 640px) { .cert-card { flex-direction: column; align-items: flex-start; } }
