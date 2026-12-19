@@ -58,7 +58,7 @@
 
 <table>
   <tr><td><strong>Nama lengkap</strong></td><td>Muhammad Arfan Jordan Nalole</td></tr>
-  <tr><td><strong>Alias</strong></td><td>OKEZ · Sir-Nalole · EruZerion · GMARFANJ · ROKEZMAN</td></tr>
+  <tr><td><strong>Alias</strong></td><td>OKEZ · Sir-Nalole · EruZerion · GMARFANJ · SIRYUZ</td></tr>
   <tr><td><strong>Kampus</strong></td><td>Universitas Bina Sarana Informatika (UBSI)</td></tr>
   <tr><td><strong>Program studi</strong></td><td>S1 Sistem Informasi</td></tr>
   <tr><td><strong>Status</strong></td><td>Skripsi</td></tr>
@@ -133,7 +133,7 @@ mindmap
 ## 🧰 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,html,css,tailwind,vite,javascript,nodejs,python,mysql,sqlite,git,github,githubactions,blender,bash,linux,windows,vscode&perline=10" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,html,css,tailwind,vite,javascript,nodejs,python,rust,mysql,sqlite,git,github,githubactions,blender,bash,linux,windows,vscode&perline=10" alt="Tech stack" />
 </p>
 
 <table>
@@ -184,7 +184,7 @@ mindmap
   </tr>
 </table>
 
-<sub>Hanya perkakas yang benar-benar pernah kupakai yang dicantumkan di sini.</sub>
+<sub>Perkakas di atas sudah dipakai di proyek nyata. 🦀 <strong>Rust</strong> masih tahap belajar - ditandai supaya tidak diklaim sebagai pengalaman produksi.</sub>
 
 ---
 
