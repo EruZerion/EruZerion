@@ -971,3 +971,10 @@ body.party .orb { opacity: .8; }
 }
 .dock-toggle:hover { background: var(--surface-2); }
 @media (max-width: 640px) { .dock-toggle { display: inline-flex; } }
+
+/* ---------- ikon di kartu skill ---------- */
+.skills-lead { max-width: 64ch; margin: -18px 0 26px; color: var(--muted); font-size: 14px; }
+.skill-icons { display: flex; flex-wrap: wrap; gap: 10px 12px; margin: 8px 0 12px; }
+.skill-icon { display: flex; flex-direction: column; align-items: center; gap: 3px; width: 46px; }
+.skill-icon img { width: 20px; height: 20px; object-fit: contain; }
+.skill-icon i { font-style: normal; font-size: 9px; line-height: 1.1; color: var(--muted); text-align: center; }
