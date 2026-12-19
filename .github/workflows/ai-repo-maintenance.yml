@@ -1,0 +1,43 @@
+name: AI Repo Maintenance
+
+on:
+  schedule:
+    # setiap 3 jam (UTC)
+    - cron: '0 */3 * * *'
+  workflow_dispatch:
+    inputs:
+      repo:
+        description: 'Repo tertentu (opsional, kosong = pilih yang paling lama)'
+        required: false
+      dry_run:
+        description: 'Dry run (generate saja, tanpa commit)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ai-repo-maintenance
+  cancel-in-progress: false
+
+jobs:
+  maintain:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Rawat satu repo
+        env:
+          GH_PAT: ${{ secrets.GH_PAT }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL || 'google/gemma-4-31b-it:free' }}
+          TARGET_REPO: ${{ github.event.inputs.repo }}
+          DRY_RUN: ${{ github.event.inputs.dry_run }}
+        run: python scripts/ai_repo_maintenance.py
