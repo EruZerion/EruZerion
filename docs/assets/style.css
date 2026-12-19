@@ -379,6 +379,7 @@ code, kbd { font-family: var(--mono); }
 }
 .bento-card:hover { transform: translateY(-4px); border-color: rgba(139, 92, 246, .5); background: var(--surface-2); }
 .bento-card.span-2 { grid-column: span 2; }
+.bento-card.span-4 { grid-column: span 4; }
 .bento-icon { font-size: 18px; color: var(--cyan); }
 .bento-card h3 { font-size: 15px; margin: 6px 0 8px; color: var(--violet-soft); }
 .bento-card p { margin: 0 0 8px; font-size: 14px; color: var(--muted); }
@@ -659,6 +660,7 @@ body.party .orb { opacity: .8; }
   .hero-right { order: -1; }
   .bento { grid-template-columns: repeat(2, 1fr); }
   .bento-card.span-2 { grid-column: span 2; }
+  .bento-card.span-4 { grid-column: span 2; }
   .skills { grid-template-columns: repeat(2, 1fr); }
   .projects { grid-template-columns: repeat(2, 1fr); }
   .project.featured { grid-column: span 2; }
@@ -670,6 +672,7 @@ body.party .orb { opacity: .8; }
   .hero-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .bento, .skills, .projects { grid-template-columns: 1fr; }
   .bento-card.span-2, .project.featured { grid-column: span 1; }
+  .bento-card.span-4 { grid-column: span 1; }
   .timeline::before { left: 56px; }
   .timeline li { grid-template-columns: 46px 1fr; gap: 18px; }
   .heatmap { grid-template-columns: repeat(10, 1fr); }
