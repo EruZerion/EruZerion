@@ -20,7 +20,7 @@
   <a href="https://instagram.com/_arfan.jordan_nalole_"><img src="https://img.shields.io/badge/Instagram-_arfan.jordan__nalole_-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://x.com/GMARFANJ"><img src="https://img.shields.io/badge/X-@GMARFANJ-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://huggingface.co/SIRYUZERION"><img src="https://img.shields.io/badge/Hugging%20Face-SIRYUZERION-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
-  <a href="https://www.kaggle.com/arfanj"><img src="https://img.shields.io/badge/Kaggle-eruzerion-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+  <a href="https://www.kaggle.com/arfanj"><img src="https://img.shields.io/badge/Kaggle-ARFANJ-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
   <a href="https://eruzerion-portfolio.pages.dev"><img src="https://img.shields.io/badge/Cloudflare-Pages%20%26%20Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" /></a>
 </p>
 
