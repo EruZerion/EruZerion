@@ -997,3 +997,13 @@ body.party .orb { opacity: .8; }
 #journey .timeline li { display: block; padding: 14px 0; }
 #journey .timeline li::before { display: none; }
 #journey .when { display: block; text-align: center; padding: 0 0 4px; }
+
+/* ---------- semua section rata tengah ---------- */
+main section:not(#home) { text-align: center; }
+main section:not(#home) .section-title { margin-inline: auto; }
+main section:not(#home) .section-label { text-align: center; }
+main section:not(#home) .lead { margin-inline: auto; }
+#terminal .terminal-body,
+#terminal .terminal-input-row,
+#terminal .hint,
+#terminal .terminal-bar { text-align: left; }
