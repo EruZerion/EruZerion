@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="ops-hub">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101a2b"/><stop offset="1" stop-color="#0b0d12"/></linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <g stroke="#f59e0b" stroke-opacity="0.10">
+    <path d="M0 60H640M0 120H640M0 180H640M0 240H640M0 300H640M80 0V360M160 0V360M240 0V360M320 0V360M400 0V360M480 0V360M560 0V360"/>
+  </g>
+  <g fill="none" stroke="#f59e0b" stroke-opacity="0.5" stroke-width="2">
+    <circle cx="520" cy="100" r="14"/><circle cx="520" cy="100" r="26"/><circle cx="520" cy="100" r="38"/>
+  </g>
+  <text x="48" y="150" font-family="Segoe UI, sans-serif" font-size="62" font-weight="800" fill="url(#ac)">ops</text>
+  <text x="48" y="208" font-family="Segoe UI, sans-serif" font-size="34" font-weight="600" fill="#e6e9f2">hub</text>
+  <text x="48" y="258" font-family="Segoe UI, sans-serif" font-size="18" fill="#8b93a7">Satu Worker, semua binding</text>
+  <text x="48" y="290" font-family="Segoe UI, sans-serif" font-size="15" fill="#f59e0b">Queues · Durable Objects · Workers AI · Analytics</text>
+</svg>

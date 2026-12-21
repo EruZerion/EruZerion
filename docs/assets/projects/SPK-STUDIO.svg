@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="SPK Studio">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1033"/><stop offset="1" stop-color="#0b0d12"/></linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <g stroke="#a78bfa" stroke-opacity="0.10">
+    <path d="M0 60H640M0 120H640M0 180H640M0 240H640M0 300H640M80 0V360M160 0V360M240 0V360M320 0V360M400 0V360M480 0V360M560 0V360"/>
+  </g>
+  <circle cx="520" cy="90" r="60" fill="#a78bfa" fill-opacity="0.12"/>
+  <text x="48" y="150" font-family="Segoe UI, sans-serif" font-size="62" font-weight="800" fill="url(#ac)">SPK</text>
+  <text x="48" y="208" font-family="Segoe UI, sans-serif" font-size="34" font-weight="600" fill="#e6e9f2">Studio</text>
+  <text x="48" y="258" font-family="Segoe UI, sans-serif" font-size="18" fill="#8b93a7">TOPSIS · SAW · analisis sensitivitas</text>
+  <text x="48" y="290" font-family="Segoe UI, sans-serif" font-size="15" fill="#22d3ee">Cloudflare Workers · D1 · Pages</text>
+</svg>
