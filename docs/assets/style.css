@@ -953,7 +953,7 @@ body.party .orb { opacity: .8; }
 
 /* ---------- thumbnail sertifikat ---------- */
 .cert-thumb {
-  width: 84px; height: 84px; flex-shrink: 0;
+  width: 132px; height: 132px; flex-shrink: 0;
   object-fit: contain; background: #fff;
   border: 1px solid var(--border); border-radius: 8px;
 }
@@ -1042,10 +1042,9 @@ main section:not(#home) > .section-label::after { display: none; }
   margin: -22px -22px 16px;
   border-bottom: 1px solid var(--border);
   background: #0a0716;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
+  height: auto;
+  object-fit: contain;
 }
-.project.featured .project-thumb { aspect-ratio: 16 / 7; }
 
 /* dock: kuncupkan nav di lebar menengah agar tidak meluber */
 @media (max-width: 900px) and (min-width: 641px) {
