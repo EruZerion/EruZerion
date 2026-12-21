@@ -1060,3 +1060,6 @@ main section:not(#home) > .section-label::after { display: none; }
   .cv-long { display: none; }
   .cv-short { display: inline; }
 }
+
+/* paragraf featured tetap di tengah kartu */
+.project.featured p { margin-inline: auto; }
