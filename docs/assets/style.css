@@ -1012,3 +1012,25 @@ main section:not(#home) .lead { margin-inline: auto; }
 main section:not(#home) > .section-label { justify-content: center; }
 main section:not(#home) > .section-label::after { flex: 0 1 64px; }
 .skills-lead { margin: -18px auto 26px; }
+
+/* label center murni: garis dekoratif disembunyikan agar teks tepat di tengah */
+main section:not(#home) > .section-label::after { display: none; }
+
+/* alur Journey: panah beranimasi antar tahap */
+#journey .timeline li { position: relative; }
+#journey .timeline li:not(:last-child)::after {
+  content: "↓";
+  position: absolute; left: 50%; bottom: -13px;
+  transform: translateX(-50%);
+  font-size: 17px; line-height: 1; font-weight: 700;
+  color: var(--cyan);
+  opacity: .7;
+  animation: journey-arrow 1.8s ease-in-out infinite;
+}
+@keyframes journey-arrow {
+  0%, 100% { transform: translateX(-50%) translateY(0); opacity: .45; }
+  50%      { transform: translateX(-50%) translateY(4px); opacity: 1; }
+}
+#journey .timeline li:nth-child(2n)::after { animation-delay: .2s; }
+#journey .timeline li:nth-child(3n)::after { animation-delay: .4s; }
+@media (prefers-reduced-motion: reduce) { #journey .timeline li::after { animation: none; } }
