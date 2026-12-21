@@ -1007,3 +1007,8 @@ main section:not(#home) .lead { margin-inline: auto; }
 #terminal .terminal-input-row,
 #terminal .hint,
 #terminal .terminal-bar { text-align: left; }
+
+/* perbaikan: label section itu flex, jadi pakai justify-content */
+main section:not(#home) > .section-label { justify-content: center; }
+main section:not(#home) > .section-label::after { flex: 0 1 64px; }
+.skills-lead { margin: -18px auto 26px; }
