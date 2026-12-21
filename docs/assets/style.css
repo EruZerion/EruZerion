@@ -1034,3 +1034,29 @@ main section:not(#home) > .section-label::after { display: none; }
 #journey .timeline li:nth-child(2n)::after { animation-delay: .2s; }
 #journey .timeline li:nth-child(3n)::after { animation-delay: .4s; }
 @media (prefers-reduced-motion: reduce) { #journey .timeline li::after { animation: none; } }
+
+/* ---------- thumbnail project ---------- */
+.project-thumb {
+  display: block;
+  width: calc(100% + 44px);
+  margin: -22px -22px 16px;
+  border-bottom: 1px solid var(--border);
+  background: #0a0716;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+.project.featured .project-thumb { aspect-ratio: 16 / 7; }
+
+/* dock: kuncupkan nav di lebar menengah agar tidak meluber */
+@media (max-width: 900px) and (min-width: 641px) {
+  .dock-links { display: none; }
+  .dock-links.open {
+    display: flex; position: absolute; top: 64px; right: 12px; left: 12px;
+    flex-direction: column; background: var(--bg-soft);
+    border: 1px solid var(--border); border-radius: 14px; padding: 14px;
+  }
+  .dock-toggle { display: inline-flex; }
+  .dock-cv { margin-left: 8px; padding: 3px 8px; font-size: 10px; }
+  .cv-long { display: none; }
+  .cv-short { display: inline; }
+}
